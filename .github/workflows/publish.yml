@@ -1,0 +1,125 @@
+# Publish the library for the Housewright app's "Check now" button.
+#
+# After the `check` workflow passes on a push to main, build the release files
+# with the app's own tool (tools/library-sync in holdTheDoorHoid/housewright,
+# checked out at a pinned commit so a change in the app cannot silently change
+# what is published) and commit them to the `published` branch:
+#
+#   published/latest.json                 manifest the app reads
+#   published/library-<version>.json.gz   the bundle it names (sha256 in the manifest)
+#
+# The app reads
+#   https://raw.githubusercontent.com/holdTheDoorHoid/housewright-library/published/latest.json
+#
+# The pinned app commit is APP_TOOL_COMMIT below: a full commit hash on the
+# app's main branch. Change it in a normal commit when the tool changes. While
+# it is empty the job skips itself with a notice. Bundles are unsigned for now
+# (signing is an open question).
+
+name: publish
+
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  # Full commit hash of holdTheDoorHoid/housewright whose tools/library-sync builds the release.
+  APP_TOOL_COMMIT: "ced8ecad6c11f12eba33a4b3e7308449a4133e18"
+
+jobs:
+  publish:
+    if: >-
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.event == 'push'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Is the app tool pinned?
+        id: pin
+        run: |
+          if [[ "$APP_TOOL_COMMIT" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice title=Publish skipped::APP_TOOL_COMMIT in .github/workflows/publish.yml is not set to a full commit hash yet, so nothing was published."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check out the library at the commit that passed
+        if: steps.pin.outputs.ok == 'true'
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          path: library
+
+      - name: Check out the app's library-sync tool at the pinned commit
+        if: steps.pin.outputs.ok == 'true'
+        uses: actions/checkout@v5
+        with:
+          repository: holdTheDoorHoid/housewright
+          ref: ${{ env.APP_TOOL_COMMIT }}
+          path: app
+          persist-credentials: false
+
+      - uses: dtolnay/rust-toolchain@stable
+        if: steps.pin.outputs.ok == 'true'
+      - uses: Swatinem/rust-cache@v2
+        if: steps.pin.outputs.ok == 'true'
+        with:
+          workspaces: app
+
+      - name: Build the release files
+        if: steps.pin.outputs.ok == 'true'
+        working-directory: app
+        run: |
+          # Dated version, plus the run number so two publishes on one day differ.
+          day=$(git -C ../library log -1 --format=%cd --date=format:%Y.%m.%d)
+          version="${day}.${GITHUB_RUN_NUMBER}"
+          cargo run -q -p housewright-library-sync -- copy --from ../library --version "$version"
+          cargo run -q -p housewright-library-sync -- bundle --out ../out
+          ls -l ../out
+          cat ../out/latest.json
+
+      - name: Commit to the published branch
+        if: steps.pin.outputs.ok == 'true'
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          repo="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$repo" published >/dev/null; then
+            git clone --quiet --depth 20 --branch published "$repo" pub
+          else
+            git init --quiet -b published pub
+            git -C pub remote add origin "$repo"
+          fi
+          cp out/latest.json out/library-*.json.gz pub/
+          cd pub
+          # Keep the five newest bundles; the manifest always names one of them.
+          old=$(ls -1 library-*.json.gz | sort -V | head -n -5)
+          if [ -n "$old" ]; then git rm -q --ignore-unmatch -f $old; rm -f $old; fi
+          cat > README.md <<'EOF'
+          # Published library releases
+
+          Written by the `publish` workflow; do not edit. `latest.json` names the
+          current bundle and its sha256. The data is CC BY 4.0 (see LICENSE on
+          the main branch); credit "Housewright appliance library contributors".
+          EOF
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          src=$(git -C ../library rev-parse --short HEAD)
+          git commit --quiet -m "Publish $(grep -o '"version": *"[^"]*"' latest.json | cut -d'"' -f4) from main@${src}"
+          git push --quiet origin published

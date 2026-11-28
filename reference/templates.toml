@@ -1,0 +1,276 @@
+# Generic template ids and keys from the Housewright app
+# (holdTheDoorHoid/housewright, templates/ at commit 01d8b19).
+# Only ids and keys are mirrored here, so `extends` and task overrides can be
+# checked without the app. Update this file when the app's templates change.
+format = 1
+app_commit = "01d8b19"
+
+[[template]]
+id = "attic"
+category = "structure"
+tasks = ["inspect", "after_storm"]
+fields = []
+
+[[template]]
+id = "boiler"
+category = "heating_cooling"
+tasks = ["service_gas", "service_oil", "service_electric", "pressure", "bleed_radiators", "leaks"]
+fields = ["fuel", "system"]
+
+[[template]]
+id = "central-ac"
+category = "heating_cooling"
+tasks = ["condenser", "condensate", "service"]
+fields = ["installed_on"]
+
+[[template]]
+id = "clothes-dryer"
+category = "appliances"
+tasks = ["lint_screen", "vent_clean", "vent_hood"]
+fields = ["fuel", "vent_length"]
+
+[[template]]
+id = "co-alarm"
+category = "safety"
+tasks = ["test", "battery", "replace"]
+fields = ["power", "end_of_life"]
+
+[[template]]
+id = "crawlspace"
+category = "structure"
+tasks = ["inspect", "vents"]
+fields = ["vented"]
+
+[[template]]
+id = "deck"
+category = "exterior"
+tasks = ["inspect", "reseal", "clean_composite"]
+fields = ["material", "last_sealed"]
+
+[[template]]
+id = "dehumidifier"
+category = "heating_cooling"
+tasks = ["filter", "bucket", "coils"]
+fields = ["drain"]
+
+[[template]]
+id = "dishwasher"
+category = "appliances"
+tasks = ["filter", "spray_arms", "leaks"]
+fields = []
+
+[[template]]
+id = "electrical-panel"
+category = "electrical"
+tasks = ["gfci_test", "afci_test", "panel_clear", "inspection"]
+fields = ["location", "has_afci"]
+
+[[template]]
+id = "exterior-siding"
+category = "exterior"
+tasks = ["spring_walk", "autumn_walk", "repaint"]
+fields = ["material", "last_painted"]
+
+[[template]]
+id = "fire-extinguisher"
+category = "safety"
+tasks = ["check", "know", "replace"]
+fields = ["location", "manufactured"]
+
+[[template]]
+id = "fireplace"
+category = "heating_cooling"
+tasks = ["inspection", "preseason", "ashes"]
+fields = ["last_swept"]
+
+[[template]]
+id = "furnace"
+category = "heating_cooling"
+tasks = ["service_gas", "service_oil", "service_electric", "autumn_startup", "vent_check_gas", "vent_check_oil", "oil_tank"]
+fields = ["fuel", "installed_on"]
+
+[[template]]
+id = "garage-door-opener"
+category = "exterior"
+tasks = ["auto_reverse", "lubricate", "springs"]
+fields = []
+
+[[template]]
+id = "garbage-disposal"
+category = "appliances"
+tasks = ["clean", "habits"]
+fields = []
+
+[[template]]
+id = "generator"
+category = "electrical"
+tasks = ["exercise_standby", "service_standby", "portable_setup"]
+fields = ["type", "fuel"]
+
+[[template]]
+id = "gutters"
+category = "exterior"
+tasks = ["clean_autumn", "check_spring"]
+fields = ["has_guards", "storeys"]
+
+[[template]]
+id = "heat-pump"
+category = "heating_cooling"
+tasks = ["outdoor_clear", "service", "condensate"]
+fields = ["installed_on"]
+
+[[template]]
+id = "heat-pump-water-heater"
+category = "plumbing"
+tasks = ["air_filter", "condensate", "relief_valve", "flush"]
+fields = ["capacity"]
+
+[[template]]
+id = "hose-bibs"
+category = "exterior"
+tasks = ["winterise", "spring_on"]
+fields = ["frost_free", "shutoff_location"]
+
+[[template]]
+id = "hvac-air-filter"
+category = "heating_cooling"
+tasks = ["check_replace"]
+fields = ["filter_size", "rating", "location"]
+
+[[template]]
+id = "irrigation"
+category = "yard"
+tasks = ["spring_start", "winterise", "backflow"]
+fields = ["shutoff_location"]
+
+[[template]]
+id = "lawn-mower"
+category = "yard"
+tasks = ["blade", "oil", "clean_store"]
+fields = ["power"]
+
+[[template]]
+id = "main-water-shutoff"
+category = "plumbing"
+tasks = ["exercise", "label"]
+fields = ["location", "valve_type"]
+
+[[template]]
+id = "pool"
+category = "yard"
+tasks = ["water", "filter", "barriers", "season"]
+fields = ["type"]
+
+[[template]]
+id = "range-hood"
+category = "appliances"
+tasks = ["grease_filter", "charcoal", "fan_light"]
+fields = ["vent_type"]
+
+[[template]]
+id = "refrigerator"
+category = "appliances"
+tasks = ["coils", "water_filter", "door_seals"]
+fields = ["water_filter", "filter_part", "coil_location"]
+
+[[template]]
+id = "roof"
+category = "structure"
+tasks = ["spring_look", "autumn_look", "inspection"]
+fields = ["material", "installed_on"]
+
+[[template]]
+id = "septic-system"
+category = "plumbing"
+tasks = ["inspect_pump", "drain_field", "habits"]
+fields = ["tank_location", "last_pumped"]
+
+[[template]]
+id = "smoke-alarm"
+category = "safety"
+tasks = ["test", "battery", "replace", "clean"]
+fields = ["power", "manufactured", "battery_type"]
+
+[[template]]
+id = "solar-panels"
+category = "electrical"
+tasks = ["production", "look", "inspection"]
+fields = ["installer"]
+
+[[template]]
+id = "sump-pump"
+category = "plumbing"
+tasks = ["test", "spring_check", "backup_battery"]
+fields = ["battery_backup", "installed_on"]
+
+[[template]]
+id = "tankless-water-heater"
+category = "plumbing"
+tasks = ["descale", "inlet_screen", "vent_service"]
+fields = ["fuel", "hard_water"]
+
+[[template]]
+id = "toilets"
+category = "plumbing"
+tasks = ["dye_test", "valves", "base"]
+fields = ["count"]
+
+[[template]]
+id = "tub-shower-caulk"
+category = "plumbing"
+tasks = ["inspect", "recaulk"]
+fields = []
+
+[[template]]
+id = "under-sink-plumbing"
+category = "plumbing"
+tasks = ["look", "supply_lines"]
+fields = []
+
+[[template]]
+id = "washing-machine"
+category = "appliances"
+tasks = ["hoses_inspect", "hoses_replace", "clean_drum"]
+fields = ["hose_type", "hoses_installed"]
+
+[[template]]
+id = "water-heater"
+category = "plumbing"
+tasks = ["flush", "relief_valve", "anode", "flue"]
+fields = ["fuel", "capacity", "anode_checked"]
+
+[[template]]
+id = "water-softener"
+category = "plumbing"
+tasks = ["salt", "brine_tank"]
+fields = ["salt_type"]
+
+[[template]]
+id = "well-pump"
+category = "plumbing"
+tasks = ["water_test", "pressure_tank", "wellhead", "inspection"]
+fields = ["last_tested", "pressure_range"]
+
+[[template]]
+id = "whole-house-water-filter"
+category = "plumbing"
+tasks = ["cartridge", "o_ring"]
+fields = ["cartridge"]
+
+[[template]]
+id = "window-ac"
+category = "heating_cooling"
+tasks = ["filter", "coils", "secure", "winter"]
+fields = ["location"]
+
+[[template]]
+id = "windows-doors"
+category = "exterior"
+tasks = ["weatherstrip", "locks", "egress"]
+fields = []
+
+[[template]]
+id = "wood-stove"
+category = "heating_cooling"
+tasks = ["inspection", "preseason", "ashes"]
+fields = ["last_swept"]

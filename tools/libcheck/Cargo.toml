@@ -1,0 +1,13 @@
+[package]
+name = "libcheck"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "Validator and link checker for the Housewright appliance library"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+url = "2"
+ureq = { version = "3", default-features = false, features = ["rustls"] }

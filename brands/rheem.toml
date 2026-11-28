@@ -1,0 +1,23 @@
+format = 1
+id = "rheem"
+name = "Rheem"
+aliases = ["RHEEM", "Rheem Manufacturing Company"]
+parent = "Paloma Rheem Holdings"
+domains = ["rheem.com"]
+website = "https://www.rheem.com/"
+support_url = "https://www.rheem.com/help-and-support/"
+manual_search_url = "https://www.rheem.com/professionals/residential-heating-and-cooling/product-documentation/"
+phone = "800-432-8373"
+note = "Phone is the assistance line on the help and support page. Water heater documents are at the residential water heating product documentation page instead of the manual_search_url, which covers heating and cooling."
+
+[[sources]]
+url = "https://www.rheem.com/help-and-support/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.rheem.com/professionals/residential-heating-and-cooling/product-documentation/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.rheem.com/professionals/residential-water-heating/product-documentation/"
+checked = 2026-11-28

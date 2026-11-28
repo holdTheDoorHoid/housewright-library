@@ -395,7 +395,7 @@ fn validate(root: &Path, lib: &Library, rep: &mut Report) {
             }
             if let Some(other) = alias_owner.get(&n) {
                 if other != stem {
-                    rep.warn(&p, format!("alias '{a}' also matches brand '{other}'; label matching will be ambiguous"));
+                    rep.warn(&p, format!("alias '{a}' also matches brand '{other}'; the app must use the category to tell them apart"));
                 }
             } else {
                 alias_owner.insert(n, stem.clone());

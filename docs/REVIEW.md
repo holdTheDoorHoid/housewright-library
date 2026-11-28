@@ -147,3 +147,51 @@ families.
   machine; entries relying on them are marked `unverified` with a note.
 - Facts describe the pages as they were on 2026-11-28. The weekly link check
   catches pages that disappear, not pages that change.
+
+## Second round: model-number patterns (2026-11-28)
+
+Integration testing in the app showed that most families could only be
+matched by brand, because 161 of 198 had no `model_patterns`. Researcher
+agents added patterns from the makers' own pages, ENERGY STAR's open data
+(which lists full model numbers by brand and product type) and CPSC recall
+notices. An Opus review then checked **every changed file** (not a sample)
+against its `pattern_sources`.
+
+| Group | Confirmed patterns kept | Moved to unconfirmed | Deleted | Examples deleted or replaced |
+|---|---|---|---|---|
+| Water heaters | 21 (4 narrowed, 2 added) | 5 | 2 | 13 |
+| Gas furnaces, central AC | 62 | 10 | 0 | 16 |
+| Heat pumps, smoke and CO alarms | ~45 (Lennox and Bryant narrowed) | 5 | 4 | ~45 |
+| Washers, dryers | 34 | 0 | 0 | 4 deleted, 6 added |
+| Refrigerators, dishwashers | 110 (2 narrowed) | 3 | 1 | 1 deleted, 12 added |
+| Boilers, thermostats, dehumidifiers, window AC | 20 (1 narrowed) | 5 | 0 | 11 |
+
+Result: 80 families have confirmed patterns (up from 37) and 44 more have
+only `unconfirmed_patterns`, which the app treats as a suggestion to confirm.
+
+What the review caught:
+
+- **Marketing names used as model numbers.** Noritz "EZ98" and Rinnai
+  "RX199iN" are sales names; the rating plate says GQ-C2860WX-FF or
+  REU-NB…FF-US. Patterns now match the plate form. Kidde "COB"/"COP" were
+  series names, and Kidde's 900-xxxx numbers are part numbers, not models;
+  both were replaced with the KN-… model numbers Kidde prints.
+- **Patterns that caught other products.** A Nest pattern matched every
+  Google device; a Carrier thermostat pattern matched a zoning panel; a
+  Bosch dishwasher pattern was really Thermador; a Frigidaire refrigerator
+  pattern matched upright freezers; Lennox heat pump patterns matched Lennox
+  air conditioners. All were narrowed or moved to unconfirmed. libcheck now
+  reports any two families of one brand whose patterns could match the same
+  model number.
+- **Invented or altered examples.** ENERGY STAR entries with their wildcard
+  placeholders stripped, series codes presented as full model numbers, and
+  two First Alert numbers that appear on no page were removed.
+- **Brand-name collisions.** Two brands sharing an alias is now an error
+  unless they are genuinely different companies printing the same name
+  (`same_label_as`).
+
+Process note: one reviewer (water heaters) read a few manufacturers' spec
+sheet PDFs to confirm rating-plate model numbers, against the project rule
+that PDFs are linked, never downloaded. Only model numbers (facts) were taken
+from them and nothing from the PDFs is stored here; the other reviewers were
+reminded of the rule and confirmed no PDFs were fetched.

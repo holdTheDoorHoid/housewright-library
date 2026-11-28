@@ -75,6 +75,7 @@ id = "rheem"
 name = "Rheem"                                 # how the brand writes its own name
 aliases = ["RHEEM", "Rheem Manufacturing Company"]   # other spellings, incl. as printed on rating labels
 parent = "Paloma Rheem Holdings"               # optional: owning company
+same_label_as = ["other-brand-id"]            # optional: a DIFFERENT company whose products carry the same printed name
 domains = ["rheem.com", "myrheem.com"]         # official domains; subdomains are included automatically
 website = "https://www.rheem.com/"
 support_url = "https://www.rheem.com/support/"           # contact / support page
@@ -91,6 +92,15 @@ Brand matching (for reading labels): the app should compare a normalised
 label string (uppercase, letters and digits only) with the normalised `name`
 and each alias. Put the exact spelling printed on rating plates in `aliases`
 when it differs from the marketing name (for example `"A. O. SMITH"`).
+
+No two brands may share a name or alias (the check refuses it), except when
+two different companies really print the same name on their products, such as
+American Standard toilets and American Standard HVAC, Bosch appliances and
+Bosch heating, or Kohler plumbing and Kohler generators. Then each brand lists
+the other in `same_label_as`, and the app tells them apart by the category
+being added. Do not add a parent company name as an alias of a sub-brand when
+the parent sells under its own name too (for example `Electrolux` on
+Frigidaire).
 
 `domains` is the allow-list for every URL in that brand's files. A brand owned
 by another company may list the parent's domain when the parent hosts the
@@ -109,6 +119,8 @@ fuel = ["gas"]                   # optional: gas | propane | electric | oil | ba
 status = "current"               # current | discontinued | unknown
 years = "2019-"                  # optional, free text: "2015-2020", "2019-", "c. 2010"
 model_patterns = ["XG##T##HE##U#", "PROG##-##N RH67"]
+unconfirmed_patterns = ["XE##T##*"]  # optional: patterns that look right but no official page fully confirms
+pattern_sources = ["https://www.rheem.com/..."]  # pages that show the model numbers or explain them (listed in [[sources]])
 model_examples = ["XG50T12HE40U0"]   # optional: real model numbers seen on the cited page
 description = "One line in our own words."   # optional
 
@@ -126,6 +138,7 @@ source = "https://www.rheem.com/..."
 [[consumables]]
 name = "Anode rod"
 part = "SP11528"                 # optional: manufacturer part number exactly as published
+alternates = ["SP11529"]         # optional: other official part numbers for the same item (superseded or equivalent)
 size = "16x25x1"                 # optional: a size instead of / as well as a part number
 replace_every = "3 years"        # optional: N unit, same syntax as app intervals
 for_task = "anode"               # optional: the template task this consumable is used in
@@ -175,6 +188,25 @@ model numbers that share it); put examples you saw in `model_examples`. If you
 only know a series name and not how its numbers look, leave `model_patterns`
 empty.
 
+Rules the check enforces:
+
+- Every `model_examples` entry must match one of the family's patterns, and
+  must be a full model number as printed on a rating plate, not a series name
+  (`COB` is a series; `KN-COB-B-LPM` is a model).
+- A family with patterns should have examples (a warning otherwise).
+- A pattern with fewer than four characters (letters, digits, `#`, `@`, `?`) before a `*` is reported as
+  very broad.
+- If an example matches another family's pattern of the same brand, the
+  patterns overlap and one of them must be narrowed (a warning).
+- Two families of the same brand must not have patterns that could both match
+  one model number (a confirmed pattern is compared with the other family's
+  confirmed and unconfirmed patterns; a warning).
+
+`unconfirmed_patterns` holds patterns that fit the model numbers seen on
+official pages but are not spelled out by the maker, or rest on only one or
+two examples. They follow the same syntax. The app should treat a match on
+one as a suggestion for the person to confirm, never as certain.
+
 ### Task overrides
 
 `[[tasks]]` entries use the app's task format
@@ -187,6 +219,10 @@ source to "manufacturer guidance (Brand)" and keeps the URL as a link.
   `reference/templates.toml`), the entry is a **partial override**: give only
   what differs (`schedule`, `steps`, `minutes`, `why`, `title`, `priority`,
   `window`). The app fills everything else from the parent.
+  A `usage` schedule may override a fixed or usage one when the maker gives a
+  count with a time cap, for example `{ kind = "usage", meter = "loads",
+  threshold = 30.0, or_every = "1 month" }` for "every 30 loads or monthly,
+  whichever comes first"; the meter must be one of the parent's `meters`.
 - If `key` is new, it is a **new task** and needs `title`, `priority`,
   `schedule`, `minutes`, `steps` (3 to 7) and `why` (at most 200 characters),
   following the app's quality rules: the safety step first, and jobs that are

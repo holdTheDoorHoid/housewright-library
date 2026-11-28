@@ -28,6 +28,8 @@ pub struct TemplateRef {
     #[serde(default)]
     #[allow(dead_code)]
     pub fields: Vec<String>,
+    #[serde(default)]
+    pub meters: Vec<String>,
     /// Task key -> "kind every-or-season", e.g. "fixed 1 year".
     #[serde(default)]
     pub schedules: std::collections::BTreeMap<String, String>,
@@ -65,6 +67,9 @@ pub struct Brand {
     #[serde(default)]
     pub aliases: Vec<String>,
     pub parent: Option<String>,
+    /// Other brands printed with the same name on labels (a different company).
+    #[serde(default)]
+    pub same_label_as: Vec<String>,
     pub domains: Vec<String>,
     pub website: String,
     pub support_url: String,
@@ -103,6 +108,10 @@ pub struct Family {
     pub years: Option<String>,
     #[serde(default)]
     pub model_patterns: Vec<String>,
+    #[serde(default)]
+    pub unconfirmed_patterns: Vec<String>,
+    #[serde(default)]
+    pub pattern_sources: Vec<String>,
     #[serde(default)]
     pub model_examples: Vec<String>,
     pub description: Option<String>,
@@ -228,6 +237,9 @@ impl Family {
         }
         for f in &self.facts {
             v.push(("fact source", f.source.as_str()));
+        }
+        for s in &self.pattern_sources {
+            v.push(("pattern source", s.as_str()));
         }
         for c in &self.consumables {
             v.push(("consumable source", c.source.as_str()));

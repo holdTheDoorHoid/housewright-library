@@ -18,8 +18,10 @@ pub fn render(lib: &Library) -> String {
     let facts: usize = fams.values().map(|f| f.facts.len()).sum();
     let cons: usize = fams.values().map(|f| f.consumables.len()).sum();
     let manuals: usize = fams.values().map(|f| f.manuals.len()).sum();
+    let with_pat = fams.values().filter(|f| !f.model_patterns.is_empty()).count();
+    let only_unc = fams.values().filter(|f| f.model_patterns.is_empty() && !f.unconfirmed_patterns.is_empty()).count();
     o.push_str(&format!(
-        "**Totals:** {} categories, {} brands, {} brand/category pairs ({} with at least one family), {} families, {} manual links, {} facts, {} consumables. {} families have {} entries marked unverified.\n\n",
+        "**Totals:** {} categories, {} brands, {} brand/category pairs ({} with at least one family), {} families, {} manual links, {} facts, {} consumables. Model-number patterns: {} families confirmed, {} more with unconfirmed patterns only. {} families have {} entries marked unverified.\n\n",
         lib.categories.len(),
         lib.brands.len(),
         pairs,
@@ -28,21 +30,24 @@ pub fn render(lib: &Library) -> String {
         manuals,
         facts,
         cons,
+        with_pat,
+        only_unc,
         unv_fams,
         unv_items
     ));
-    o.push_str("| Category | Template | Brands | Pairs with families | Families | Facts | Unverified entries |\n|---|---|---|---|---|---|---|\n");
+    o.push_str("| Category | Template | Brands | Pairs with families | Families | With model patterns | Facts | Unverified entries |\n|---|---|---|---|---|---|---|---|\n");
     for (cid, c) in &lib.categories {
         let cf: Vec<_> = fams.values().filter(|f| &f.category == cid).collect();
         let done = c.brands.iter().filter(|b| cf.iter().any(|f| &f.brand == *b)).count();
         o.push_str(&format!(
-            "| {}{} | {} | {} | {} | {} | {} | {} |\n",
+            "| {}{} | {} | {} | {} | {} | {} | {} | {} |\n",
             c.name,
             if c.life_safety { " (life-safety)" } else { "" },
             c.template.as_deref().map(|t| format!("`{t}`")).unwrap_or_else(|| "none yet".into()),
             c.brands.len(),
             done,
             cf.len(),
+            format!("{} (+{} unconfirmed)", cf.iter().filter(|f| !f.model_patterns.is_empty()).count(), cf.iter().filter(|f| f.model_patterns.is_empty() && !f.unconfirmed_patterns.is_empty()).count()),
             cf.iter().map(|f| f.facts.len()).sum::<usize>(),
             cf.iter().map(|f| f.unverified_count()).sum::<usize>()
         ));

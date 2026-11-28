@@ -150,6 +150,50 @@ pub fn pattern_matches(pattern: &str, model: &str) -> bool {
     go(&p, &m)
 }
 
+/// Whether some model number could match both patterns (both normalised internally).
+pub fn patterns_intersect(a: &str, b: &str) -> bool {
+    fn class(c: char) -> u8 {
+        // bit 1 = digit, bit 2 = letter
+        match c {
+            '#' => 1,
+            '@' => 2,
+            '?' | '*' => 3,
+            c if c.is_ascii_digit() => 1,
+            _ => 2,
+        }
+    }
+    fn one(x: char, y: char) -> bool {
+        let lit = |c: char| !matches!(c, '#' | '@' | '?');
+        match (lit(x), lit(y)) {
+            (true, true) => x == y,
+            (true, false) => class(x) & class(y) != 0,
+            (false, true) => class(x) & class(y) != 0,
+            (false, false) => class(x) & class(y) != 0,
+        }
+    }
+    let a: Vec<char> = normalise_model(a).chars().collect();
+    let b: Vec<char> = normalise_model(b).chars().collect();
+    let mut memo = std::collections::HashMap::new();
+    fn go(a: &[char], b: &[char], i: usize, j: usize, m: &mut std::collections::HashMap<(usize, usize), bool>) -> bool {
+        if let Some(&r) = m.get(&(i, j)) {
+            return r;
+        }
+        let r = match (a.get(i), b.get(j)) {
+            (None, None) => true,
+            (Some('*'), _) if go(a, b, i + 1, j, m) => true,
+            (_, Some('*')) if go(a, b, i, j + 1, m) => true,
+            (Some('*'), Some(&y)) if y != '*' => go(a, b, i, j + 1, m),
+            (Some(&x), Some('*')) if x != '*' => go(a, b, i + 1, j, m),
+            (Some('*'), Some('*')) => go(a, b, i + 1, j + 1, m),
+            (Some(&x), Some(&y)) => one(x, y) && go(a, b, i + 1, j + 1, m),
+            _ => false,
+        };
+        m.insert((i, j), r);
+        r
+    }
+    go(&a, &b, 0, 0, &mut memo)
+}
+
 pub fn host_allowed(host: &str, domains: &[String]) -> bool {
     let host = host.trim_start_matches("www.").to_ascii_lowercase();
     domains.iter().any(|d| {
@@ -354,7 +398,7 @@ fn validate(root: &Path, lib: &Library, rep: &mut Report) {
     }
 
     // Brands.
-    let mut alias_owner: HashMap<String, String> = HashMap::new();
+    let mut alias_owner: HashMap<String, Vec<(String, String)>> = HashMap::new();
     for (stem, b) in &lib.brands {
         let p = root.join(format!("brands/{stem}.toml"));
         if b.format != 1 {
@@ -393,12 +437,30 @@ fn validate(root: &Path, lib: &Library, rep: &mut Report) {
                 rep.err(&p, format!("alias '{a}' is too short to match on a label"));
                 continue;
             }
-            if let Some(other) = alias_owner.get(&n) {
-                if other != stem {
-                    rep.warn(&p, format!("alias '{a}' also matches brand '{other}'; the app must use the category to tell them apart"));
+            alias_owner.entry(n).or_default().push((stem.clone(), a.clone()));
+        }
+    }
+
+    for owners in alias_owner.values() {
+        for (i, (b1, a1)) in owners.iter().enumerate() {
+            for (b2, _) in owners.iter().skip(i + 1) {
+                if b1 == b2 {
+                    continue;
                 }
-            } else {
-                alias_owner.insert(n, stem.clone());
+                let declared = |x: &String, y: &String| lib.brands.get(x).map_or(false, |b| b.same_label_as.contains(y));
+                let p = root.join(format!("brands/{b1}.toml"));
+                if declared(b1, b2) || declared(b2, b1) {
+                    rep.warn(&p, format!("'{a1}' is also how brand '{b2}' is labelled (declared in same_label_as); the app must use the category to tell them apart"));
+                } else {
+                    rep.err(&p, format!("name or alias '{a1}' also matches brand '{b2}'; remove the duplicate, or if two companies really print the same name, list each other in same_label_as"));
+                }
+            }
+        }
+    }
+    for (stem, b) in &lib.brands {
+        for o in &b.same_label_as {
+            if !lib.brands.contains_key(o) || o == stem {
+                rep.err(&root.join(format!("brands/{stem}.toml")), format!("same_label_as '{o}' is not another brand id"));
             }
         }
     }
@@ -462,17 +524,43 @@ fn validate(root: &Path, lib: &Library, rep: &mut Report) {
         }
 
         // Model patterns.
-        for pat in &f.model_patterns {
+        for pat in f.model_patterns.iter().chain(f.unconfirmed_patterns.iter()) {
             if let Some(why) = pattern_problem(pat) {
                 rep.err(&p, format!("model pattern '{pat}' {why}"));
+            } else {
+                let n = normalise_model(pat);
+                let lead = n.chars().take_while(|c| *c != '*').count();
+                if lead < 4 && n.contains('*') {
+                    rep.warn(&p, format!("model pattern '{pat}' is very broad (fewer than four characters before '*')"));
+                }
             }
+        }
+        for pat in &f.model_patterns {
+            if f.unconfirmed_patterns.contains(pat) {
+                rep.err(&p, format!("pattern '{pat}' is listed as both confirmed and unconfirmed"));
+            }
+        }
+        if (!f.model_patterns.is_empty() || !f.unconfirmed_patterns.is_empty()) && f.pattern_sources.is_empty() {
+            rep.warn(&p, "model patterns without pattern_sources: list the official pages that show these model numbers");
+        }
+        if !f.model_patterns.is_empty() && f.model_examples.is_empty() {
+            rep.warn(&p, "model_patterns without model_examples: add real model numbers from the cited pages");
         }
         for ex in &f.model_examples {
             if normalise_model(ex).chars().any(|c| !c.is_ascii_alphanumeric()) {
                 rep.err(&p, format!("model example '{ex}' must be letters and digits (spaces, - / . allowed)"));
             }
-            if !f.model_patterns.is_empty() && !f.model_patterns.iter().any(|pat| pattern_matches(pat, ex)) {
-                rep.warn(&p, format!("model example '{ex}' matches none of the model patterns"));
+            if normalise_model(ex).len() < 4 {
+                rep.warn(&p, format!("model example '{ex}' is very short; make sure it is a full model number, not a series name"));
+            }
+            let pats: Vec<&String> = f.model_patterns.iter().chain(f.unconfirmed_patterns.iter()).collect();
+            if !pats.is_empty() && !pats.iter().any(|pat| pattern_matches(pat, ex)) {
+                rep.err(&p, format!("model example '{ex}' matches none of the model patterns"));
+            }
+            for ((ob, of), other) in &lib.families {
+                if ob == bdir && of != fstem && other.model_patterns.iter().any(|pat| pattern_matches(pat, ex)) {
+                    rep.warn(&p, format!("model example '{ex}' also matches a pattern of {ob}/{of}; make the patterns more specific"));
+                }
             }
         }
 
@@ -578,6 +666,15 @@ fn validate(root: &Path, lib: &Library, rep: &mut Report) {
                     let kind = s.get("kind").and_then(|v| v.as_str()).unwrap_or("");
                     let val = s.get("every").or_else(|| s.get("season")).or_else(|| s.get("or_every")).and_then(|v| v.as_str()).unwrap_or("");
                     let summary = format!("{kind} {val}");
+                    if kind == "usage" {
+                        let meter = s.get("meter").and_then(|v| v.as_str()).unwrap_or("");
+                        if !parent.map_or(false, |tr| tr.meters.iter().any(|m| m == meter)) {
+                            rep.err(&p, format!("{what}: usage meter '{meter}' is not a meter of the parent template"));
+                        }
+                        if s.get("threshold").and_then(|v| v.as_float().or(v.as_integer().map(|i| i as f64))).map_or(true, |x| x <= 0.0) {
+                            rep.err(&p, format!("{what}: usage schedule needs a positive threshold"));
+                        }
+                    }
                     if parent.and_then(|tr| tr.schedules.get(&t.key)) == Some(&summary) {
                         rep.warn(&p, format!("{what}: schedule repeats the generic template ({summary}); drop it or put the guidance in a fact"));
                     }
@@ -611,6 +708,24 @@ fn validate(root: &Path, lib: &Library, rep: &mut Report) {
         }
         if f.facts.is_empty() && f.consumables.is_empty() && f.tasks.is_empty() && f.warranty.is_none() {
             rep.warn(&p, "no facts, consumables, tasks or warranty yet");
+        }
+    }
+
+    // Confirmed patterns of two families of the same brand must not overlap.
+    let fams: Vec<_> = lib.families.iter().collect();
+    for (i, ((b1, f1), x)) in fams.iter().enumerate() {
+        for ((b2, f2), y) in fams.iter().skip(i + 1) {
+            if b1 != b2 {
+                continue;
+            }
+            let pairs = x.model_patterns.iter().flat_map(|p| y.model_patterns.iter().chain(y.unconfirmed_patterns.iter()).map(move |q| (p, q))).chain(x.unconfirmed_patterns.iter().flat_map(|p| y.model_patterns.iter().map(move |q| (p, q))));
+            for (p, q) in pairs {
+                {
+                    if patterns_intersect(p, q) {
+                        rep.warn(&root.join(format!("families/{b1}/{f1}.toml")), format!("model pattern '{p}' overlaps '{q}' of {b2}/{f2}: one model number could match both families"));
+                    }
+                }
+            }
         }
     }
 
@@ -654,6 +769,17 @@ mod tests {
         assert!(pattern_matches("PROG##-##N RH67", "PROG50-38N RH67"));
         assert!(!pattern_matches("WRF5##", "WRF555SDFZ"));
         assert!(!pattern_matches("XG@#", "XG55"));
+    }
+
+    #[test]
+    fn intersections() {
+        assert!(patterns_intersect("EL##K*", "EL16KC1"));
+        assert!(patterns_intersect("WRF5##*", "WRF*"));
+        assert!(!patterns_intersect("WFW####@*", "WTW####@*"));
+        assert!(!patterns_intersect("RG1*", "RG2*"));
+        assert!(patterns_intersect("GD9*", "G@9S*"));
+        assert!(!patterns_intersect("AB#", "AB@"));
+        assert!(patterns_intersect("AB?", "AB@"));
     }
 
     #[test]

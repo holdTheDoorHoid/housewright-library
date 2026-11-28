@@ -12,29 +12,7 @@ kind = "manual-pdf"
 title = "Cube dehumidifier user manual (2024)"
 url = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/dehumidifiers/mad20s1qwt/MAD20S1QWT-2024-Cube-Manual.pdf"
 source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/dehumidifiers/mad20s1qwt/MAD20S1QWT-2024-Cube-Manual.pdf"
-unverified = true
-note = "page not fetched; URL and details taken from search results"
-
-[[facts]]
-topic = "filter"
-text = "Wash the air filters in clean water about every two weeks, dry them and refit. The reminder shows after roughly 250 hours; on the Cube, hold the fan button for 3 seconds to reset it."
-source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/dehumidifiers/mad20s1qwt/MAD20S1QWT-2024-Cube-Manual.pdf"
-unverified = true
-note = "figure read from a search-result excerpt; the page or PDF was not opened"
-
-[[facts]]
-topic = "care"
-text = "Unplug before cleaning, never run it without the filters, and clean the case with mild detergent only, no bleach or abrasives. Pump models also have a mesh filter in the bucket to rinse."
-source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/dehumidifiers/mad20s1qwt/MAD20S1QWT-2024-Cube-Manual.pdf"
-unverified = true
-note = "figure read from a search-result excerpt; the page or PDF was not opened"
-
-[[tasks]]
-key = "filter"
-schedule = { kind = "fixed", every = "2 weeks" }
-note = "Midea manuals ask for about a fortnightly filter wash.; figure from a search-result excerpt, page not opened."
-source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/dehumidifiers/mad20s1qwt/MAD20S1QWT-2024-Cube-Manual.pdf"
-unverified = true
+note = "Link confirmed live (application/pdf) by HEAD request at review; contents not opened."
 
 [[sources]]
 url = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/dehumidifiers/mad20s1qwt/MAD20S1QWT-2024-Cube-Manual.pdf"

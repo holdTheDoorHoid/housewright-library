@@ -6,7 +6,7 @@ category = "boiler"
 extends = "boiler"
 fuel = ["gas", "propane"]
 status = "current"
-model_patterns = ["IP###S", "IP######C"]
+model_patterns = ["IP###S", "IP######C", "I150SN"]
 model_examples = ["i150SN", "IP199199C", "IP150199C", "IP199S", "IP060S"]
 description = "Rinnai I-Series and I-Series+ condensing boilers, in heat-only (Solo) and combi versions."
 

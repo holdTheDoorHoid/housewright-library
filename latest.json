@@ -1,0 +1,10 @@
+{
+  "format": "housewright-library-release",
+  "library_format": 1,
+  "version": "2026.11.28.2",
+  "commit": "f38e043ede7ca4efe459193325c2eec03c8e0bc4",
+  "published": "2026-11-28",
+  "bundle": "library-2026.11.28.2.json.gz",
+  "sha256": "6b28eb7959008c0d2396fa73385c5e8c4c109915c3d39aab5c090f4ec7ccd48b",
+  "size": 97870
+}

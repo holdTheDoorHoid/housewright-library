@@ -5,6 +5,10 @@ name = "GE and GE Profile dishwashers"
 category = "dishwasher"
 status = "current"
 description = "GE, GE Profile and Cafe dishwashers with fine and ultra-fine filters; some models self-clean."
+model_patterns = ["GDT##*", "GDP##*", "GDF##*", "GBF###*", "GBT###*", "PDT##*", "PDP##*"]
+unconfirmed_patterns = ["CDT###*"]
+pattern_sources = ["https://data.energystar.gov/resource/q8py-6w3f.json", "https://www.geappliances.com/appliance/GE-ENERGY-STAR-Top-Control-with-Stainless-Steel-Interior-Dishwasher-with-Sanitize-Cycle-GDT670SYVFS", "https://www.geappliances.com/appliance/GE-ENERGY-STAR-Fingerprint-Resistant-Top-Control-with-Stainless-Steel-Interior-Dishwasher-with-Sanitize-Cycle-Dry-Boost-with-Fan-Assist-GDP665SYNFS", "https://www.geappliances.com/appliance/GE-Profile-ENERGY-STAR-Fingerprint-Resistant-Top-Control-Stainless-Steel-Interior-Dishwasher-with-Sanitize-Cycle-Dry-Boost-PDT715SYNFS"]
+model_examples = ["GDT670SYVFS", "GDP665SYNFS", "PDT715SYNFS"]
 
 [[manuals]]
 kind = "support-page"
@@ -26,4 +30,24 @@ source = "https://products.geappliances.com/appliance/gea-support-search-content
 [[sources]]
 url = "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35611"
 title = "Dishwasher filter cleaning"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/q8py-6w3f.json"
+title = "ENERGY STAR Certified Residential Dishwashers, brand filter: GE, GE Profile, Cafe"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.geappliances.com/appliance/GE-ENERGY-STAR-Top-Control-with-Stainless-Steel-Interior-Dishwasher-with-Sanitize-Cycle-GDT670SYVFS"
+title = "GE Top Control Dishwasher - GDT670SYVFS"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.geappliances.com/appliance/GE-ENERGY-STAR-Fingerprint-Resistant-Top-Control-with-Stainless-Steel-Interior-Dishwasher-with-Sanitize-Cycle-Dry-Boost-with-Fan-Assist-GDP665SYNFS"
+title = "GE Top Control Dishwasher - GDP665SYNFS"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.geappliances.com/appliance/GE-Profile-ENERGY-STAR-Fingerprint-Resistant-Top-Control-Stainless-Steel-Interior-Dishwasher-with-Sanitize-Cycle-Dry-Boost-PDT715SYNFS"
+title = "GE Profile Top Control Dishwasher - PDT715SYNFS"
 checked = 2026-11-28

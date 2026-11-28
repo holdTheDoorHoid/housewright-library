@@ -6,6 +6,8 @@ category = "dryer"
 status = "current"
 fuel = ["electric", "gas"]
 description = "Samsung electric and gas front-load dryers."
+model_patterns = ["DVE##@##*", "DVE##@@##*", "DVG##@##*", "DVG##@@##*", "DV##@##*", "DV##@@##*"]
+pattern_sources = ["https://data.energystar.gov/resource/t9u7-4d2j.json"]
 
 [[manuals]]
 kind = "support-page"
@@ -31,4 +33,9 @@ source = "https://www.samsung.com/us/support/answer/ANS10001019/"
 [[sources]]
 url = "https://www.samsung.com/us/support/answer/ANS10001019/"
 title = "How to clean your Samsung dryer"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/t9u7-4d2j.json"
+title = "ENERGY STAR Certified Clothes Dryers, brand filter: Samsung"
 checked = 2026-11-28

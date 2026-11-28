@@ -6,7 +6,8 @@ category = "heat-pump"
 extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
-model_examples = ["SL22KLV", "EL21KLV", "EL19KPV", "EL18KSLV", "EL16KP1", "ML16KP2", "ML14KP1"]
+model_patterns = ["EL##KP*", "EL##KL*", "EL##KSL*", "ML##KP*", "ML##KSP*", "SL##KL*"]
+pattern_sources = ["https://www.lennox.com/products/heating-cooling/heat-pumps", "https://data.energystar.gov/resource/3m3x-a2hy.json"]
 description = "Lennox split heat pumps in the Dave Lennox Signature, Elite and Merit series, including cold-climate models."
 
 [[manuals]]
@@ -48,4 +49,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.lennox.com/residential/owners/assistance/warranty/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/3m3x-a2hy.json"
+title = "ENERGY STAR ducted heat pumps dataset, filtered to Lennox"
 checked = 2026-11-28

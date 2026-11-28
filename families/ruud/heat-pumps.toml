@@ -6,7 +6,10 @@ category = "heat-pump"
 extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
-model_examples = ["UP19AY", "UP18AZ", "RP15AZ", "RP14AY", "WP15AZ"]
+model_patterns = ["RP##A@*", "RD##A@*", "UP##A@*", "WP##A@*"]
+unconfirmed_patterns = ["WSP##A@*"]
+pattern_sources = ["https://www.ruud.com/products/hvac/heat_pumps/", "https://data.energystar.gov/resource/3m3x-a2hy.json"]
+model_examples = ["UP19AY24AJVC", "UP18AZ36AJVC", "RP14AY42AJ2N", "RD16AY24AJVC", "WP14AY42AJ2N"]
 description = "Ruud Endeavor Line heat pumps from Choice and Achiever to Achiever Plus and Ultra."
 
 [[manuals]]
@@ -42,4 +45,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.ruud.com/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/3m3x-a2hy.json"
+title = "ENERGY STAR ducted heat pumps dataset, filtered to Ruud"
 checked = 2026-11-28

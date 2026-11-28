@@ -5,6 +5,9 @@ name = "hOmeLabs dehumidifiers (Wi-Fi and pump models)"
 category = "dehumidifier"
 status = "current"
 description = "hOmeLabs portable dehumidifiers, sold in sizes from 8 to 50 pints, some with a built-in pump."
+unconfirmed_patterns = ["HME####"]
+pattern_sources = ["https://data.energystar.gov/resource/mgiu-hu4z.json"]
+model_examples = ["HME0088", "HME0089"]
 
 [[manuals]]
 kind = "manual-search"
@@ -43,4 +46,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.homelabs.com/pages/warranty"
 title = "hOmeLabs warranty"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/mgiu-hu4z.json"
+title = "ENERGY STAR dehumidifiers dataset, brand filter hOmeLabs"
 checked = 2026-11-28

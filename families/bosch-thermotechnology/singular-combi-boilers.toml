@@ -7,6 +7,9 @@ extends = "boiler"
 fuel = ["gas"]
 status = "current"
 description = "95 percent AFUE condensing combi boilers with a built-in circulator."
+unconfirmed_patterns = ["SINGULAR####"]
+pattern_sources = ["https://data.energystar.gov/resource/6rww-hpns.json"]
+model_examples = ["SINGULAR 4000", "SINGULAR 5200"]
 
 [[manuals]]
 kind = "product-page"
@@ -26,4 +29,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.bosch-homecomfort.com/us/en/ocs/residential/singular-combi-boilers-18584728-p/"
 title = "Opened at review"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6rww-hpns.json"
+title = "ENERGY STAR boilers dataset, brand filter Bosch"
 checked = 2026-11-28

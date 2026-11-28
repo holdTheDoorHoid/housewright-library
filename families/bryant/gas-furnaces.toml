@@ -6,7 +6,9 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
-model_examples = ["987M", "926T", "820S", "916S"]
+unconfirmed_patterns = ["916@@*", "926@@*", "927@@*", "935@@*", "986@@*", "987@@*", "800@@*", "801@@*", "810@@*", "830@@*", "880@@*"]
+pattern_sources = ["https://www.bryant.com/en/us/products/gas-furnaces/", "https://data.energystar.gov/resource/i97v-e8au.json"]
+model_examples = ["916SA30026M14", "926TC30040V14", "927TA48060V17", "935CB48060C17", "986TD30040C14", "987MC42060C17"]
 description = "Bryant gas furnaces in three tiers: Evolution, Preferred and Legacy, each model named by three digits and one or two letters."
 
 [[manuals]]
@@ -59,4 +61,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.bryant.com/en/us/current-owners/warranty-information/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/i97v-e8au.json"
+title = "ENERGY STAR Certified Furnaces, brand filter: Bryant"
 checked = 2026-11-28

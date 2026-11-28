@@ -5,6 +5,9 @@ name = "Bosch front load washers"
 category = "washer"
 status = "current"
 description = "Bosch US washers (compact and full size)."
+unconfirmed_patterns = ["WAW###@#UC", "WGA#####*", "WGB###@@UC"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
+model_examples = ["WAW285H1UC", "WGB246AXUC"]
 
 [[manuals]]
 kind = "product-page"
@@ -45,4 +48,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.bosch-home.com/us/owner-support/get-support/owner-manuals"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: Bosch"
 checked = 2026-11-28

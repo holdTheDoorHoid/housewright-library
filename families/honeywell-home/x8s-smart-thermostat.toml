@@ -6,6 +6,9 @@ category = "thermostat"
 fuel = ["hardwired"]
 status = "current"
 description = "Honeywell Home Wi-Fi thermostat sold by Resideo."
+unconfirmed_patterns = ["X8V*"]
+pattern_sources = ["https://data.energystar.gov/resource/7p2p-wkbf.json"]
+model_examples = ["X8VMC8B", "X8VWF7W", "X8VWF10B"]
 
 [[manuals]]
 kind = "product-page"
@@ -40,4 +43,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.resideo.com/us/en/thermostat-wiring-compatibility/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/7p2p-wkbf.json"
+title = "ENERGY STAR smart thermostats dataset, brand filter First Alert / Honeywell Home"
 checked = 2026-11-28

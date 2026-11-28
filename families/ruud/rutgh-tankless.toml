@@ -6,6 +6,9 @@ category = "water-heater-tankless"
 extends = "tankless-water-heater"
 fuel = ["gas"]
 status = "current"
+unconfirmed_patterns = ["RUTGH*", "CRUTGH*"]
+pattern_sources = ["https://data.energystar.gov/resource/6sbi-yuk2.json"]
+model_examples = ["RUTGH-S10I", "RUTGH-SR11I", "RUTGH-CS11I"]
 description = "Condensing RUTGH series (built-in EcoNet Wi-Fi on select models) and non-condensing indoor RUTG series."
 
 [[manuals]]
@@ -31,4 +34,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.ruud.com/product/RUTG-Series-High-Efficiency-Non-Condensing-Indoor-Tankless-Gas-Water-Heaters/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6sbi-yuk2.json"
+title = "ENERGY STAR gas water heaters, brand filter Ruud"
 checked = 2026-11-28

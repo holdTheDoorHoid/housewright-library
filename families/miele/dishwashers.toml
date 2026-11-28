@@ -5,6 +5,9 @@ name = "Miele dishwashers"
 category = "dishwasher"
 status = "current"
 description = "Miele USA dishwashers; support articles are on mieleusa.com, which blocks automated fetching."
+model_patterns = ["G50##SC*", "G52##SC*", "G71##SC*", "G72##SC*", "G73##SC*", "G75##SC*", "G76##SC*", "G77##SC*", "G79##SC*"]
+pattern_sources = ["https://data.energystar.gov/resource/q8py-6w3f.json"]
+model_examples = ["G 5006 SCU", "G 5056 SCVi", "G 7156 SCVi", "G 7516 SCi"]
 unverified = true
 note = "mieleusa.com returned 403 to WebFetch and curl at review; the link below comes from search results and no facts are recorded"
 
@@ -21,3 +24,8 @@ url = "https://www.mieleusa.com/support/customer-assistance/dishwashing-1316/all
 checked = 2026-11-28
 unverified = true
 note = "source blocked automated fetch at review; URL from search results"
+
+[[sources]]
+url = "https://data.energystar.gov/resource/q8py-6w3f.json"
+title = "ENERGY STAR Certified Residential Dishwashers, brand filter: Miele"
+checked = 2026-11-28

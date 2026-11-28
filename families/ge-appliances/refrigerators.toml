@@ -5,6 +5,10 @@ name = "GE and GE Profile refrigerators"
 category = "refrigerator"
 status = "current"
 description = "GE, GE Profile and Cafe refrigerators; the filter type depends on the model."
+model_patterns = ["GTE##@*", "GNE##@*", "GFE##@*", "GDE##@*", "GIE##@*", "GSE##@*", "GPE##@*", "GBE##@*", "GWE##@*", "GYE##@*", "PVD##@*", "PNE##@*", "PFE##@*", "PYE##@*", "PWE##@*"]
+unconfirmed_patterns = ["CVE##@*", "CFE##@*", "CGE##@*", "CJE##@*", "CXE##@*", "CYE##@*"]
+pattern_sources = ["https://data.energystar.gov/resource/p5st-her9.json", "https://www.geappliances.com/appliance/GE-ENERGY-STAR-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTE18GTNRWW", "https://www.geappliances.com/appliance/GE-ENERGY-STAR-27-0-Cu-Ft-Fingerprint-Resistant-French-Door-Refrigerator-GNE27JYMFS", "https://www.geappliances.com/appliance/GE-Profile-ENERGY-STAR-27-9-Cu-Ft-Smart-Fingerprint-Resistant-4-Door-French-Door-Refrigerator-with-Door-In-Door-PVD28BYNFS"]
+model_examples = ["GTE18GTNRWW", "GNE27JYMFS", "PVD28BYNFS"]
 
 [[manuals]]
 kind = "support-page"
@@ -59,4 +63,24 @@ checked = 2026-11-28
 [[sources]]
 url = "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16933"
 title = "SmartWater and related filters"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/p5st-her9.json"
+title = "ENERGY STAR Certified Residential Refrigerators, brand filter: GE, GE Profile, Cafe"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.geappliances.com/appliance/GE-ENERGY-STAR-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTE18GTNRWW"
+title = "GE ENERGY STAR 17.5 Cu. Ft. Top-Freezer Refrigerator - GTE18GTNRWW"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.geappliances.com/appliance/GE-ENERGY-STAR-27-0-Cu-Ft-Fingerprint-Resistant-French-Door-Refrigerator-GNE27JYMFS"
+title = "GE ENERGY STAR 27.0 Cu. Ft. French-Door Refrigerator - GNE27JYMFS"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.geappliances.com/appliance/GE-Profile-ENERGY-STAR-27-9-Cu-Ft-Smart-Fingerprint-Resistant-4-Door-French-Door-Refrigerator-with-Door-In-Door-PVD28BYNFS"
+title = "GE Profile 27.9 Cu. Ft. 4-Door French-Door Refrigerator - PVD28BYNFS"
 checked = 2026-11-28

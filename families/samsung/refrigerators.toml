@@ -5,6 +5,10 @@ name = "Samsung refrigerators"
 category = "refrigerator"
 status = "current"
 description = "Samsung refrigerators including Family Hub; filter type depends on model."
+model_patterns = ["RF70*", "RF90*", "RF23*", "RF27*", "RF29*", "RF32*", "RF28*", "RF30*", "RF22*", "RF24*", "RS27*", "RT18*"]
+unconfirmed_patterns = ["RF25*", "RF80*", "RM80*", "RS22*", "RT16*", "RT21*", "RT70*"]
+pattern_sources = ["https://data.energystar.gov/resource/p5st-her9.json", "https://www.samsung.com/us/refrigerators/french-door/bespoke-4-door-flex-refrigerator-29-cu-ft-with-family-hub-32-and-ai-vision-in-stainless-steel-sku-rf29db9900qdaa/"]
+model_examples = ["RF29DB9900QDAA", "RF23DB9900QDAA", "RF29BB8600APAA"]
 
 [[manuals]]
 kind = "support-page"
@@ -41,4 +45,14 @@ source = "https://www.samsung.com/us/support/answer/ANS10005090/"
 [[sources]]
 url = "https://www.samsung.com/us/support/answer/ANS10005090/"
 title = "How to replace the water filter in a Samsung refrigerator"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/p5st-her9.json"
+title = "ENERGY STAR Certified Residential Refrigerators, brand filter: Samsung"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.samsung.com/us/refrigerators/french-door/bespoke-4-door-flex-refrigerator-29-cu-ft-with-family-hub-32-and-ai-vision-in-stainless-steel-sku-rf29db9900qdaa/"
+title = "Samsung Bespoke 4-Door Flex refrigerator product page (RF29DB9900QD and variants)"
 checked = 2026-11-28

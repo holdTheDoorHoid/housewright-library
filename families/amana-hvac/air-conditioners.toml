@@ -7,7 +7,8 @@ extends = "central-ac"
 fuel = ["electric"]
 status = "current"
 model_patterns = ["ALX@#@*", "AXV#S*"]
-model_examples = ["ALXS4N", "ALXS4B", "ALXT7C", "ALXS5B", "AXV6S", "AXV9S"]
+pattern_sources = ["https://www.amana-hac.com/products/air-conditioners"]
+model_examples = ["ALXS3BN1810A", "ALXS4BA2410A", "ALXT7CA3610A", "AXV6SA1810A", "AXV9SA2410A"]
 description = "Amana R-32 central air conditioners from entry single-stage to variable-speed inverter models."
 
 [[manuals]]

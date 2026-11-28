@@ -5,6 +5,10 @@ name = "LG refrigerators"
 category = "refrigerator"
 status = "current"
 description = "LG refrigerators with internal water filters; filter code depends on model."
+model_patterns = ["LF25*", "LF29*", "LF26*", "LF21*", "LF24*", "LF27*", "LF30*", "LF31*", "LF32*", "LRF@@####*", "LRM@@####*", "LRY@@####*", "LRD@@####*", "LT18*", "LBNC#####*"]
+unconfirmed_patterns = ["LTCS#####*", "LRONC####*", "LRB@@####*", "LS23*", "LS27*", "LB12*"]
+pattern_sources = ["https://data.energystar.gov/resource/p5st-her9.json"]
+model_examples = ["LT18SO000S", "LT18SO000V", "LBNC15251U", "LTCS20030"]
 
 [[manuals]]
 kind = "manual-search"
@@ -47,4 +51,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.lg.com/us/appliances-accessories/lg-lt1000pb-refrigerator-water-filter"
 title = "LT1000P accessory page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/p5st-her9.json"
+title = "ENERGY STAR Certified Residential Refrigerators, brand filter: LG"
 checked = 2026-11-28

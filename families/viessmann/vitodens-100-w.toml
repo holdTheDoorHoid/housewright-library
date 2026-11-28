@@ -6,9 +6,10 @@ category = "boiler"
 extends = "boiler"
 fuel = ["gas", "propane"]
 status = "current"
-model_patterns = ["B1HE-##", "B1HE-###", "B1KE-###"]
-model_examples = ["B1HE-85", "B1HE-199", "B1KE-120"]
 description = "Wall-hung condensing gas boilers, 95 percent AFUE; B1KE models add on-demand hot water."
+model_patterns = ["B1HE-##", "B1HE-###", "B1KE-###"]
+pattern_sources = ["https://www.viessmann-us.com/en/products/vitodens/vitodens-100-b1he.html"]
+model_examples = ["B1HE-85", "B1HE-199", "B1KE-120"]
 
 [[manuals]]
 kind = "product-page"

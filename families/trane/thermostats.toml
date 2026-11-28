@@ -5,8 +5,10 @@ name = "Trane smart and traditional thermostats"
 category = "thermostat"
 fuel = ["hardwired"]
 status = "current"
-model_examples = ["XR724", "XL824", "XL850", "XL1050", "UX360", "XR202", "XR303"]
 description = "Trane XL and XR series thermostats and the Link UX360 smart control."
+unconfirmed_patterns = ["TCONT824*"]
+pattern_sources = ["https://data.energystar.gov/resource/7p2p-wkbf.json"]
+model_examples = ["TCONT824AS52DB"]
 
 [[manuals]]
 kind = "product-page"
@@ -52,4 +54,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://support.tranehome.com"
 title = "Linked official page; loads, checked at review (link only)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/7p2p-wkbf.json"
+title = "ENERGY STAR smart thermostats dataset, brand filter Trane"
 checked = 2026-11-28

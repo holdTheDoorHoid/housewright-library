@@ -6,7 +6,10 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
-model_examples = ["GRVT80", "GDVT80", "GR9S92", "GRVM97"]
+model_patterns = ["GD9@9#*", "GR9@9#*"]
+unconfirmed_patterns = ["GDV@9#*", "GRV@9#*"]
+pattern_sources = ["https://www.goodmanmfg.com/products/gas-furnaces/90-afue-gas-furnaces", "https://data.energystar.gov/resource/i97v-e8au.json"]
+model_examples = ["GD9S960403BN", "GR9S960403AN", "GR9T960303AN", "GDVM970603BN", "GRVT960403BN"]
 description = "Goodman gas furnaces in two groups: 80 percent AFUE and 90-plus percent AFUE."
 
 [[manuals]]
@@ -60,4 +63,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.goodmanmfg.com/warranty-information"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/i97v-e8au.json"
+title = "ENERGY STAR Certified Furnaces, brand filter: Goodman"
 checked = 2026-11-28

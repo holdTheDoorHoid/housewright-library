@@ -6,7 +6,8 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
-model_examples = ["EL296V"]
+unconfirmed_patterns = ["EL19#@*", "EL29#@*"]
+pattern_sources = ["https://www.lennox.com/residential/products/heating-cooling/furnaces/el296v", "https://data.energystar.gov/resource/i97v-e8au.json"]
 description = "Lennox Elite series gas furnaces, such as the EL296V two-stage variable-speed model."
 
 [[manuals]]
@@ -44,4 +45,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.lennox.com/residential/owners/assistance/warranty/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/i97v-e8au.json"
+title = "ENERGY STAR Certified Furnaces, brand filter: Lennox"
 checked = 2026-11-28

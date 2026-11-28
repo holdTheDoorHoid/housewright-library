@@ -5,6 +5,10 @@ name = "GE and GE Profile dryers"
 category = "dryer"
 status = "current"
 description = "GE and GE Profile electric and gas clothes dryers."
+model_patterns = ["GFD##@@*", "GTD##@@*", "PFD##@@*", "PTD##@@*"]
+unconfirmed_patterns = ["GFT##@@*", "GFV##@@*"]
+pattern_sources = ["https://data.energystar.gov/resource/t9u7-4d2j.json"]
+model_examples = ["GTD68EBMRWS", "GTD68EBMRDG", "GTD68GBMRWS", "GTD69EBPYWR"]
 
 [[manuals]]
 kind = "support-page"
@@ -30,4 +34,9 @@ source = "https://products.geappliances.com/appliance/gea-support-search-content
 [[sources]]
 url = "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17442"
 title = "Dryer excessive lint"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/t9u7-4d2j.json"
+title = "ENERGY STAR Certified Clothes Dryers, brand filter: GE and GE Profile"
 checked = 2026-11-28

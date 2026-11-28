@@ -5,6 +5,8 @@ name = "Speed Queen clothes dryers"
 category = "dryer"
 status = "current"
 description = "Speed Queen residential clothes dryers."
+unconfirmed_patterns = ["ADE??*###T*", "ADG??*###T*"]
+pattern_sources = ["https://data.energystar.gov/resource/t9u7-4d2j.json"]
 
 [[manuals]]
 kind = "manual-search"
@@ -31,4 +33,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://speedqueen.com/warranty-check/"
 title = "Linked official page; loads, checked at review (link only)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/t9u7-4d2j.json"
+title = "ENERGY STAR Certified Clothes Dryers, brand filter: Speed Queen"
 checked = 2026-11-28

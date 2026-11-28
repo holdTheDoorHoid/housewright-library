@@ -6,6 +6,9 @@ category = "heat-pump"
 extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
+unconfirmed_patterns = ["4A6V*", "5A6V*", "5A5V*", "5A6H*", "4A6L*"]
+pattern_sources = ["https://data.energystar.gov/resource/3m3x-a2hy.json"]
+model_examples = ["4A6V0X24A1", "4A6V0X36A1", "5A6H5018A1", "5A6H6024A1", "4A6L9024A1"]
 description = "Variable-speed, multi-speed and single-stage heat pumps in 2 to 5 ton sizes, including cold-climate versions."
 
 [[manuals]]
@@ -41,4 +44,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.americanstandardair.com/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/3m3x-a2hy.json"
+title = "ENERGY STAR ducted heat pumps dataset, filtered to American Standard"
 checked = 2026-11-28

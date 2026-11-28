@@ -6,6 +6,9 @@ category = "water-heater-heat-pump"
 extends = "heat-pump-water-heater"
 fuel = ["electric"]
 status = "current"
+unconfirmed_patterns = ["PROUH##*"]
+pattern_sources = ["https://data.energystar.gov/resource/v7jr-74b4.json"]
+model_examples = ["PROUH40 T2 RU400-30", "PROUH50 T2 RU375-30", "PROUH65 T0 RU120-M"]
 description = "Ruud heat pump storage heaters, including 120 volt plug-in models and versions with leak protection."
 
 [[manuals]]
@@ -30,4 +33,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.ruud.com/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/v7jr-74b4.json"
+title = "ENERGY STAR heat pump water heaters, brand filter Ruud"
 checked = 2026-11-28

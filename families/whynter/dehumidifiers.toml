@@ -5,6 +5,9 @@ name = "Whynter portable dehumidifiers (RPD series)"
 category = "dehumidifier"
 status = "current"
 description = "Whynter portable dehumidifiers sold under RPD model numbers, some with a built-in pump."
+model_patterns = ["RPD-###*"]
+pattern_sources = ["https://www.cpsc.gov/Recalls/2021/two-million-dehumidifiers-with-well-known-brand-names-recalled-due-to-fire-and-burn"]
+model_examples = ["RPD-302W", "RPD-503SP", "RPD-702WP"]
 
 [[manuals]]
 kind = "manual-pdf"

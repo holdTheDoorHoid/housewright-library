@@ -6,8 +6,9 @@ category = "water-heater-heat-pump"
 extends = "heat-pump-water-heater"
 fuel = ["electric"]
 status = "current"
-model_patterns = ["HPT*", "FPTU*"]
-model_examples = ["HPTU-50N 130", "HPTS-66 210", "FPTU-80 130"]
+model_patterns = ["HPT@##*", "FPTU##*"]
+pattern_sources = ["https://www.hotwater.com/residential/water-heaters/hybrid-electric-heat-pump/"]
+model_examples = ["HPTU-50N 130", "HPTS-66 210", "HPTA-50 210", "HPTU-80CTA 130", "FPTU-80 130"]
 description = "Voltex heat pump storage heaters in 50, 66 and 80 gallon sizes, plus split system and Voltex MAX variants."
 
 [[manuals]]

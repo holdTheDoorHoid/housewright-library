@@ -5,7 +5,8 @@ name = "X-Sense XS01 wireless smoke alarms"
 category = "smoke-alarm"
 fuel = ["battery"]
 status = "current"
-model_patterns = ["XS01-W*"]
+model_patterns = ["XS01-WR", "XS01-WX"]
+pattern_sources = ["https://www.x-sense.com/pages/support"]
 model_examples = ["XS01-WR", "XS01-WX"]
 description = "Wireless smoke alarms: the interconnecting XS01-WR runs on a replaceable CR123A battery and the Wi-Fi XS01-WX on a battery rated for about a year."
 

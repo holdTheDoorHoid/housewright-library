@@ -5,7 +5,8 @@ name = "USI 10-year battery smoke alarms"
 category = "smoke-alarm"
 fuel = ["battery", "hardwired"]
 status = "current"
-model_patterns = ["USI/SM/10YR", "USI/SM/HW10YR/P"]
+unconfirmed_patterns = ["USI/SM/10YR", "USI/SM/HW10YR/P"]
+pattern_sources = ["https://www.universalsecurity.com/products/10-year-battery-smoke-and-fire-alarm-usi-sm-10yr", "https://www.universalsecurity.com/products/hardwire-smoke-and-fire-alarm-with-10-year-battery-backup-usi-sm-hw10yr-p"]
 model_examples = ["USI/SM/10YR", "USI/SM/HW10YR/P"]
 description = "USI smoke and fire alarms sold with ten-year sealed batteries, in battery-only and hardwired-with-backup versions."
 

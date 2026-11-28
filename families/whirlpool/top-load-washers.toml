@@ -5,6 +5,9 @@ name = "Whirlpool top-load washers"
 category = "washer"
 status = "current"
 description = "Whirlpool top-load washing machines, including models with a Clean Washer cycle."
+model_patterns = ["WTW####@*"]
+unconfirmed_patterns = ["WTW###@@*"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
 
 [[manuals]]
 kind = "manual-search"
@@ -55,4 +58,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.whirlpool.com/owners.html"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: Whirlpool"
 checked = 2026-11-28

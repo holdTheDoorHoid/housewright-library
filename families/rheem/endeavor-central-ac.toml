@@ -6,8 +6,9 @@ category = "central-ac"
 extends = "central-ac"
 fuel = ["electric"]
 status = "current"
-model_patterns = ["RA##@@*", "WA##@@*"]
-model_examples = ["RA19AY", "RA18AZ", "RA16AY", "RA14AZ", "RA13NY", "WA15AY"]
+model_patterns = ["RA1#@@*", "WA1#@@*"]
+pattern_sources = ["https://www.rheem.com/products/residential/heating-and-cooling/air-conditioners/"]
+model_examples = ["RA13NY36AJ1NA", "RA14AZ18AJ1NA", "RA16AY48AJ2NA", "RA19AY36AJVCA", "RA15AZ24AJ3CA", "WA15AY18AJ1NA"]
 description = "Rheem split air conditioners: Prestige, Classic Plus, Classic and Select series."
 
 [[manuals]]

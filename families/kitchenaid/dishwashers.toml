@@ -5,6 +5,10 @@ name = "KitchenAid dishwashers"
 category = "dishwasher"
 status = "current"
 description = "KitchenAid dishwashers; some models have a maintenance-free filter with nothing to clean."
+model_patterns = ["KDT@###*", "KDFS###*"]
+unconfirmed_patterns = ["KDPS###*"]
+pattern_sources = ["https://data.energystar.gov/resource/q8py-6w3f.json"]
+model_examples = ["KDTF324PPA", "KDTF924PPA"]
 
 [[manuals]]
 kind = "support-page"
@@ -19,4 +23,9 @@ source = "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher
 
 [[sources]]
 url = "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Cleaning_and_Care/How_to_Clean_the_Dishwasher_Filters"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/q8py-6w3f.json"
+title = "ENERGY STAR Certified Residential Dishwashers, brand filter: KitchenAid"
 checked = 2026-11-28

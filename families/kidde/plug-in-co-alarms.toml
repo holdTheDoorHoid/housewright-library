@@ -1,13 +1,15 @@
 format = 1
 id = "plug-in-co-alarms"
 brand = "kidde"
-name = "Kidde plug-in CO alarms with AA backup (COP series)"
+name = "Kidde plug-in CO alarms with battery backup (COP series)"
 category = "co-alarm"
 fuel = ["battery"]
 status = "current"
-model_patterns = ["COP*"]
-model_examples = ["COP", "COPD", "COPDW", "COPDLG", "COPDLQW"]
-description = "CO alarms that plug into an outlet and keep running on AA batteries during an outage; some add a display, smart features or gas detection."
+model_patterns = ["KNCOPDP*"]
+unconfirmed_patterns = ["KNCOBDP*"]
+pattern_sources = ["https://www.kidde.com/products/carbon-monoxide-alarms/ac-plugin-carbon-monoxide-alarm-with-digital-display", "https://www.kidde.com/products/carbon-monoxide-alarms/ac-plugin-carbon-monoxide-alarm-with-battery-backup", "https://www.kidde.com/products/carbon-monoxide-alarms/worry-free-bedroom-carbon-monoxide-alarm-with-10-year-battery-backup-digital-display-and-voice-alarm", "https://www.kidde.com/products/carbon-monoxide-alarms/worry-free-living-area-carbon-monoxide-alarm-with-10-year-battery-backup-and-digital-display", "https://www.kidde.com/home-safety/en/us/products/fire-safety/co-alarms/kn-cob-dp-ls/"]
+model_examples = ["KN-COP-DP-B", "KN-COP-DP-10YB", "KN-COP-DP-10YL", "KN-COB-DP2", "KN-COB-DP-LS"]
+description = "CO alarms that plug into an outlet and keep running on a backup battery during an outage (AA in most models, a sealed 10-year lithium battery in the Worry-Free models); some add a display, smart features or gas detection."
 
 [[manuals]]
 kind = "product-page"
@@ -52,4 +54,29 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.kidde.com/support/carbon-monoxide-alarms/replacement-faqs"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/products/carbon-monoxide-alarms/ac-plugin-carbon-monoxide-alarm-with-digital-display"
+title = "Kidde KN-COP-DP-B product page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/products/carbon-monoxide-alarms/ac-plugin-carbon-monoxide-alarm-with-battery-backup"
+title = "Kidde KN-COB-DP2 product page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/products/carbon-monoxide-alarms/worry-free-bedroom-carbon-monoxide-alarm-with-10-year-battery-backup-digital-display-and-voice-alarm"
+title = "Kidde KN-COP-DP-10YB product page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/products/carbon-monoxide-alarms/worry-free-living-area-carbon-monoxide-alarm-with-10-year-battery-backup-and-digital-display"
+title = "Kidde KN-COP-DP-10YL product page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/home-safety/en/us/products/fire-safety/co-alarms/kn-cob-dp-ls/"
+title = "Kidde KN-COB-DP-LS product page"
 checked = 2026-11-28

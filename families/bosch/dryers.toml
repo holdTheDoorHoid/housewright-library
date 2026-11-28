@@ -5,6 +5,10 @@ name = "Bosch condenser dryers"
 category = "dryer"
 status = "current"
 description = "Bosch US tumble dryers, including 500 and 800 series with a self-cleaning condenser."
+model_patterns = ["WT@8????UC"]
+unconfirmed_patterns = ["WQB###@@UC"]
+pattern_sources = ["https://data.energystar.gov/resource/t9u7-4d2j.json"]
+model_examples = ["WTG86403UC", "WTW87NH1UC", "WTG865H4UC"]
 
 [[manuals]]
 kind = "product-page"
@@ -33,4 +37,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.bosch-home.com/us/owner-support/get-support/dryers"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/t9u7-4d2j.json"
+title = "ENERGY STAR Certified Clothes Dryers, brand filter: Bosch"
 checked = 2026-11-28

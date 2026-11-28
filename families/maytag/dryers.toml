@@ -5,6 +5,9 @@ name = "Maytag clothes dryers"
 category = "dryer"
 status = "current"
 description = "Maytag electric and gas clothes dryers."
+model_patterns = ["MED####@*", "MGD####@*"]
+unconfirmed_patterns = ["MEDB###@*", "MGDB###@*"]
+pattern_sources = ["https://data.energystar.gov/resource/t9u7-4d2j.json"]
 
 [[manuals]]
 kind = "support-page"
@@ -16,4 +19,9 @@ note = "page blocked automated fetch; URL from search results. Each model has it
 
 [[sources]]
 url = "https://www.maytag.com/owners-center-pdp.MEDX655DW.html"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/t9u7-4d2j.json"
+title = "ENERGY STAR Certified Clothes Dryers, brand filter: Maytag"
 checked = 2026-11-28

@@ -7,6 +7,9 @@ extends = "boiler"
 fuel = ["gas"]
 status = "current"
 description = "Lochinvar residential wall and floor mount condensing boilers including combi versions."
+unconfirmed_patterns = ["WHB###@*", "KHB###@*", "NKB###@*", "NKC###@*", "NCF###@*"]
+pattern_sources = ["https://www.lochinvar.com/en_US/residential/boilers/", "https://data.energystar.gov/resource/6rww-hpns.json"]
+model_examples = ["WHB055L-SG101", "KHB055L-SG101", "NKB080L-SG0", "NKC110L-SG0", "NCF110L-SG0"]
 
 [[manuals]]
 kind = "product-page"
@@ -37,4 +40,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.lochinvar.com/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6rww-hpns.json"
+title = "ENERGY STAR boilers dataset, brand filter Lochinvar"
 checked = 2026-11-28

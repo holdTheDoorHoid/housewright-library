@@ -7,6 +7,7 @@ extends = "well-pump"
 fuel = ["electric"]
 status = "current"
 model_patterns = ["W5G*", "W8G*", "W12G*", "W16G*", "W22G*"]
+pattern_sources = ["https://www.littlegiant.com/products/submersible-well-pumps/residential-duty-submersible-well-pumps/little-giant-4-inch-submersible-well-pumps/4-inch-submersible-well-pump/"]
 model_examples = ["W5G05S8-21P", "W12G10S10-22S", "W22G15S8-32P"]
 description = "Residential-duty 4 inch deep well pumps, 1/2 to 1.5 hp, thermoplastic (P) or stainless steel (S) pump ends."
 

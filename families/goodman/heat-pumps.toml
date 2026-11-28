@@ -6,7 +6,9 @@ category = "heat-pump"
 extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
-model_examples = ["GLZS4B", "GLZS5B", "GLZT7C", "GZV6S", "GZV7S", "GZV9S"]
+model_patterns = ["GZV#S*", "GLZ@#@*"]
+pattern_sources = ["https://www.goodmanmfg.com/products/heat-pumps"]
+model_examples = ["GZV6SA1810A", "GZV6SA3610A", "GZV7SA2410A", "GZV7SA4810A"]
 description = "Goodman split-system heat pumps, including variable-speed inverter models."
 
 [[manuals]]

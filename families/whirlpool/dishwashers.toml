@@ -4,7 +4,11 @@ brand = "whirlpool"
 name = "Whirlpool dishwashers"
 category = "dishwasher"
 status = "current"
-description = "Whirlpool dishwashers with a removable two-part filter; model patterns not confirmed."
+description = "Whirlpool dishwashers with a removable two-part filter; model patterns confirmed from ENERGY STAR listings, except those in unconfirmed_patterns."
+model_patterns = ["WDT###@@*"]
+unconfirmed_patterns = ["WDF###@@*", "WDTF####*", "UDPS####*"]
+pattern_sources = ["https://data.energystar.gov/resource/q8py-6w3f.json"]
+model_examples = ["UDPS5118PP"]
 
 [[manuals]]
 kind = "manual-search"
@@ -31,4 +35,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://producthelp.whirlpool.com/Dishwashers/Product_Info/Dishwasher_Cleaning_and_Care/How_to_Clean_the_Dishwasher_Filters"
 title = "How to clean the dishwasher filters"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/q8py-6w3f.json"
+title = "ENERGY STAR Certified Residential Dishwashers, brand filter: Whirlpool"
 checked = 2026-11-28

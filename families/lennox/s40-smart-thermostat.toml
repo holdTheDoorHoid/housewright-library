@@ -5,7 +5,6 @@ name = "Lennox S40 smart thermostat"
 category = "thermostat"
 fuel = ["hardwired"]
 status = "current"
-model_examples = ["S40"]
 description = "Lennox smart thermostat for communicating Lennox equipment, with room sensors and an air quality monitor as add-ons."
 
 [[manuals]]

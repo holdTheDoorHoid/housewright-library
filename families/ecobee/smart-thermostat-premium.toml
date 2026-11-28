@@ -6,6 +6,9 @@ category = "thermostat"
 fuel = ["hardwired"]
 status = "current"
 description = "Wi-Fi thermostat with a 4-inch touchscreen and air quality monitoring."
+unconfirmed_patterns = ["EB-STATE6-##"]
+pattern_sources = ["https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-premium/"]
+model_examples = ["EB-STATE6-01"]
 
 [[manuals]]
 kind = "product-page"

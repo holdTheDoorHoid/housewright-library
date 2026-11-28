@@ -4,7 +4,11 @@ brand = "whirlpool"
 name = "Whirlpool refrigerators"
 category = "refrigerator"
 status = "current"
-description = "Whirlpool full-size refrigerators that use everydrop water filters; model patterns not confirmed."
+description = "Whirlpool full-size refrigerators that use everydrop water filters; model patterns confirmed from ENERGY STAR listings, except those in unconfirmed_patterns."
+model_patterns = ["WRFF####*", "WRMF####*", "WRF###@@*", "WRTX####*", "WRFC####*", "WRB###@@*", "WRS###@@*", "WRT###@@*", "WRMC####*"]
+unconfirmed_patterns = ["URBC####*", "WRFA##@*"]
+pattern_sources = ["https://data.energystar.gov/resource/p5st-her9.json"]
+model_examples = ["WRFF3136SB", "WRMF3336SV", "WRFF3136SW", "WRMF3336SW", "WRB551WNBS"]
 
 [[manuals]]
 kind = "manual-search"
@@ -70,4 +74,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://producthelp.whirlpool.com/Refrigeration/Full-Size_Refrigerators/Product_Info/Cleaning_and_Care/How_and_When_to_Safely_Clean_the_Condenser_Coils"
 title = "Cleaning the condenser coils"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/p5st-her9.json"
+title = "ENERGY STAR Certified Residential Refrigerators, brand filter: Whirlpool"
 checked = 2026-11-28

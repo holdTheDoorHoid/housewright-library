@@ -6,9 +6,10 @@ category = "boiler"
 extends = "boiler"
 fuel = ["gas"]
 status = "current"
-model_patterns = ["NCB-###/###H"]
-model_examples = ["NCB-190/060H", "NCB-240/130H", "NCB-250/150H"]
 description = "Wall-hung condensing combi-boilers giving space heat and on-demand hot water."
+model_patterns = ["NCB-###/###H"]
+pattern_sources = ["https://www.navieninc.com/series/ncb-h"]
+model_examples = ["NCB-190/060H", "NCB-240/130H", "NCB-250/150H"]
 
 [[manuals]]
 kind = "support-page"

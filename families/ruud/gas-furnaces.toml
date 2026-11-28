@@ -6,7 +6,10 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
-model_examples = ["U98MV", "U97MV", "R96T", "R972V", "R951V", "R801T"]
+model_patterns = ["R951@*", "R962V*", "R972V*", "R96T*", "U97MV*", "U98MV*"]
+unconfirmed_patterns = ["R921@*", "R801@*", "R802V*", "U802V*"]
+pattern_sources = ["https://www.ruud.com/products/hvac/gas_furnaces/", "https://data.energystar.gov/resource/i97v-e8au.json"]
+model_examples = ["R951T0403A17M4", "R951V0403A17M4S", "R962V0403A17M4S", "R972V0403A17UPS", "R96TA0402317MSA", "U97MV0603A17DHS", "U98MV0703A17UPS"]
 description = "Ruud Endeavor Line gas furnaces in Ultra, Achiever Plus and Achiever tiers, 80 to 98 percent AFUE."
 
 [[manuals]]
@@ -48,4 +51,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.ruud.com/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/i97v-e8au.json"
+title = "ENERGY STAR Certified Furnaces, brand filter: Ruud"
 checked = 2026-11-28

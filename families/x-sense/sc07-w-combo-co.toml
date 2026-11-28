@@ -6,6 +6,7 @@ category = "co-alarm"
 fuel = ["battery"]
 status = "current"
 model_patterns = ["SC07-W"]
+pattern_sources = ["https://www.x-sense.com/pages/support"]
 model_examples = ["SC07-W"]
 description = "Wireless-interconnecting combination smoke and CO alarm with a sealed 10-year battery; ETL certified to the UL 217 smoke standard."
 
@@ -33,4 +34,8 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.x-sense.com/blogs/tips/how-long-do-smoke-detectors-last"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.x-sense.com/pages/support"
 checked = 2026-11-28

@@ -5,6 +5,9 @@ name = "Electrolux front load washers"
 category = "washer"
 status = "current"
 description = "Electrolux front load washers; owner help sits on owner.electrolux.com."
+model_patterns = ["ELFW####*"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
+model_examples = ["ELFW4333AW"]
 
 [[manuals]]
 kind = "support-page"
@@ -44,3 +47,8 @@ note = "fetch timed out at review; URL from search results"
 url = "https://owner.electrolux.com/support-articles/article/1853590-how-to-clean-care-for-your-front-load-washer"
 checked = 2026-11-28
 note = "opened at review; article body is empty (title and related links only)"
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: Electrolux"
+checked = 2026-11-28

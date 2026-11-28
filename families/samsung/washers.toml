@@ -5,6 +5,8 @@ name = "Samsung front-load and top-load washers"
 category = "washer"
 status = "current"
 description = "Samsung washing machines of both layouts, with a Self Clean cycle; front-loaders also have a pump filter."
+model_patterns = ["WF##@##*", "WF##@@##*", "WA##@##*", "WA##@@##*"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
 
 [[manuals]]
 kind = "support-page"
@@ -31,7 +33,7 @@ source = "https://www.samsung.com/us/support/troubleshoot/TSG10007246/"
 
 [[tasks]]
 key = "clean_drum"
-schedule = { kind = "fixed", every = "1 month" }
+schedule = { kind = "usage", meter = "loads", threshold = 30.0, or_every = "1 month" }
 note = "The maker suggests Self Clean about monthly or every 30 to 40 loads."
 source = "https://www.samsung.com/us/support/troubleshoot/TSG10007246/"
 
@@ -42,4 +44,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.samsung.com/us/support/troubleshoot/TSG10007246/"
 title = "Washer or laundry smells bad"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: Samsung"
 checked = 2026-11-28

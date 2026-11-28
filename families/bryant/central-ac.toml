@@ -6,7 +6,8 @@ category = "central-ac"
 extends = "central-ac"
 fuel = ["electric"]
 status = "current"
-model_examples = ["191VAN", "148TAN", "146SAN", "134SAN", "135SAN"]
+unconfirmed_patterns = ["134SA*", "135SA*", "146SA*", "148TA*", "186CN*", "189BN*", "191VA*"]
+pattern_sources = ["https://www.bryant.com/en/us/products/air-conditioners/"]
 description = "Bryant split-system air conditioners; Coastal versions end in C."
 
 [[manuals]]

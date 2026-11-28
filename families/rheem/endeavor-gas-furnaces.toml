@@ -6,7 +6,9 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
-model_examples = ["R98MV", "R97MV", "R962V", "R951V", "R921V", "R802V"]
+model_patterns = ["R802V*", "R921@*", "R951@*", "R962V*", "R972V*", "R97MV*", "R98MV*", "R96TA*"]
+pattern_sources = ["https://www.rheem.com/products/residential/heating-and-cooling/furnaces/"]
+model_examples = ["R802V0754A17DZSCAP", "R951V0403A17M4SCAP", "R972V0403A17UPSCAP", "R98MV0603A17UPSGAP", "R921T0403A17M4SNAS", "R96TA0402317MSA"]
 description = "Rheem Endeavor Line gas furnaces: Prestige, Classic Plus and Classic series from 80 to 98 percent AFUE."
 
 [[manuals]]

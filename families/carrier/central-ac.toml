@@ -6,8 +6,8 @@ category = "central-ac"
 extends = "central-ac"
 fuel = ["electric"]
 status = "current"
-model_patterns = ["26@@@#*"]
-model_examples = ["26VNA1", "26TPA8", "26SPA6", "26SCA5", "26SCA4"]
+unconfirmed_patterns = ["26VNA*", "26TPA*", "26SPA*", "26SCA*"]
+pattern_sources = ["https://www.carrier.com/residential/en/us/products/air-conditioners/"]
 description = "Carrier split-system air conditioners; model numbers start 26, and Coastal versions of some models end in C."
 
 [[manuals]]

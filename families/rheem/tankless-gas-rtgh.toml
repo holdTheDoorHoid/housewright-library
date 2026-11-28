@@ -6,6 +6,10 @@ category = "water-heater-tankless"
 extends = "tankless-water-heater"
 fuel = ["gas", "propane"]
 status = "current"
+model_patterns = ["RTGH*"]
+unconfirmed_patterns = ["RTGR##*", "RECTGH*", "ECERTGH*", "CRTGH*"]
+pattern_sources = ["https://www.rheem.com/products/residential/water-heating/tankless/", "https://data.energystar.gov/resource/6sbi-yuk2.json"]
+model_examples = ["RTGH-SR11I", "RTGH-S10I", "RTGH-84DVLP-3", "RTGH-95DVELN-3", "RTG-R70XELN-3", "RECTGH-S10IN"]
 description = "Rheem IKONIC, RTGH and RTG-R series gas tankless units, indoor and outdoor."
 
 [[manuals]]
@@ -35,4 +39,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.rheem.com/professionals/residential-water-heating/product-documentation/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6sbi-yuk2.json"
+title = "ENERGY STAR gas water heaters, brand filter Rheem"
 checked = 2026-11-28

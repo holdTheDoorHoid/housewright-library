@@ -6,8 +6,9 @@ category = "water-heater-tank"
 extends = "water-heater"
 fuel = ["gas", "propane"]
 status = "current"
-model_patterns = ["PROPG*"]
-model_examples = ["PROPG75-100U RH HE EC3"]
+unconfirmed_patterns = ["PROPG75100*"]
+pattern_sources = ["https://www.rheem.com/products/residential/water-heating/tank/", "https://data.energystar.gov/resource/6sbi-yuk2.json"]
+model_examples = ["PROPG75-100U RH HE EC3", "PROPG75-100P RH HE EC3"]
 description = "Heavy duty power vent gas storage heater with a built-in leak sensor and two anode rods."
 
 [[manuals]]
@@ -57,4 +58,13 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.rheem.com/products/residential/water-heating/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.rheem.com/products/residential/water-heating/tank/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6sbi-yuk2.json"
+title = "ENERGY STAR gas water heaters, brand filter Rheem"
 checked = 2026-11-28

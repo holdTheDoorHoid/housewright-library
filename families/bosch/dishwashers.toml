@@ -5,6 +5,10 @@ name = "Bosch dishwashers"
 category = "dishwasher"
 status = "current"
 description = "Bosch dishwashers sold in the US; filter at the bottom of the tub."
+model_patterns = ["SHP#*", "SHX#*", "SHE#*", "SHV#*", "SPE#*"]
+unconfirmed_patterns = ["SGE#*", "SGX#*"]
+pattern_sources = ["https://data.energystar.gov/resource/q8py-6w3f.json"]
+model_examples = ["SHX78CC5UC", "SGE53C56UC", "SGX78C55UC"]
 
 [[manuals]]
 kind = "manual-search"
@@ -30,4 +34,9 @@ note = "The cleaning page links /get-support/owner-manuals, which redirects here
 [[sources]]
 url = "https://www.bosch-home.com/us/owner-support/dishwashers/cleaning-maintenance"
 title = "Bosch US dishwasher cleaning and maintenance"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/q8py-6w3f.json"
+title = "ENERGY STAR Certified Residential Dishwashers, brand filter: Bosch"
 checked = 2026-11-28

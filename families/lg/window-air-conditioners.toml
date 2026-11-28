@@ -5,6 +5,9 @@ name = "LG window air conditioners"
 category = "window-ac"
 status = "current"
 description = "LG window-mounted air conditioners, many with a clean-filter indicator light."
+unconfirmed_patterns = ["LW####@@@@"]
+pattern_sources = ["https://data.energystar.gov/resource/5xn2-dv4h.json"]
+model_examples = ["LW1022FVSM", "LW1222IVSM", "LW1522IVSM", "LW8022IVSM"]
 
 [[manuals]]
 kind = "support-page"
@@ -37,4 +40,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT32013622-20152779781882/"
 title = "LG Canada: cleaning the filter (room air conditioner)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/5xn2-dv4h.json"
+title = "ENERGY STAR room air conditioners dataset, brand filter LG"
 checked = 2026-11-28

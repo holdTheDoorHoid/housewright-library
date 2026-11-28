@@ -7,6 +7,9 @@ extends = "boiler"
 fuel = ["gas"]
 status = "current"
 description = "Burnham-family high efficiency residential gas boilers and combis from U.S. Boiler Company."
+unconfirmed_patterns = ["ALTA-###*", "ALTAC-###*"]
+pattern_sources = ["https://data.energystar.gov/resource/6rww-hpns.json"]
+model_examples = ["ALTA-080", "ALTA-150", "ALTAC-136", "ALTAC-200"]
 
 [[manuals]]
 kind = "product-page"
@@ -37,4 +40,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.usboiler.net/us-boiler-product-literature.html"
 title = "Linked from home page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6rww-hpns.json"
+title = "ENERGY STAR boilers dataset, brand filter Burnham"
 checked = 2026-11-28

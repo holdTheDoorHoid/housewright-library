@@ -6,6 +6,9 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
+unconfirmed_patterns = ["AD9@9#*", "AR9@9#*", "ADV@9#*", "ARV@9#*"]
+pattern_sources = ["https://data.energystar.gov/resource/i97v-e8au.json"]
+model_examples = ["AD9S960403BN", "AR9T960303AN", "ADVM970603BN", "ARVT960403BN"]
 description = "Amana gas furnaces in an 80 percent and a 90 plus percent AFUE line."
 
 [[manuals]]
@@ -47,4 +50,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.amana-hac.com/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/i97v-e8au.json"
+title = "ENERGY STAR Certified Furnaces, brand filter: Amana"
 checked = 2026-11-28

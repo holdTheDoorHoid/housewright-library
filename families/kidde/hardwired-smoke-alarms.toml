@@ -5,8 +5,10 @@ name = "Kidde hardwired smoke alarms with battery backup"
 category = "smoke-alarm"
 fuel = ["hardwired"]
 status = "current"
-model_patterns = ["20SAR*", "20SA10*", "50SA10*"]
-model_examples = ["20SAR", "20SAR9V", "20SA10", "20SA10-V", "50SA10-S"]
+model_patterns = ["20SAR*"]
+unconfirmed_patterns = ["20SA10*", "50SA10*", "RGSAR*"]
+pattern_sources = ["https://www.kidde.com/products/smoke-alarms"]
+model_examples = ["20SAR", "20SAR9V", "20SAR-W", "20SA10", "20SA10-V", "50SA10-S", "RGSAR-RW"]
 description = "Alarms wired to household power with a backup battery: AA, 9V or a sealed 10-year type depending on model."
 
 [[manuals]]

@@ -6,8 +6,9 @@ category = "water-heater-tankless"
 extends = "tankless-water-heater"
 fuel = ["gas", "propane"]
 status = "current"
-model_patterns = ["ATHR*", "ATM*"]
-model_examples = ["ATHR-199X3 100", "ATM-180M-N 100"]
+model_patterns = ["ATHR###*", "ATM###*"]
+pattern_sources = ["https://www.hotwater.com/residential/water-heaters/gas-tankless/"]
+model_examples = ["ATHR-199X3 100", "ATHR-160M 100", "ATM-180M-N 100", "ATM-140X3-N 100"]
 description = "Condensing gas tankless line in premium (Adapt+) and standard (Adapt SC) versions."
 
 [[manuals]]

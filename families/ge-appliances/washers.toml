@@ -5,6 +5,10 @@ name = "GE and GE Profile washers"
 category = "washer"
 status = "current"
 description = "GE and GE Profile front-load and top-load washers; manuals are looked up per model on the GE support site."
+model_patterns = ["GFW###@*", "GTW###@*", "PFW###@*", "PTW###@*"]
+unconfirmed_patterns = ["PFQ##@@*"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
+model_examples = ["GTW490ACJ2WS", "GTW490ACJ3WS", "GTW490ACJ4WS", "GTW490ACJ5WS", "GTW490ACJ6WS"]
 
 [[manuals]]
 kind = "support-page"
@@ -16,4 +20,9 @@ note = "page blocked automated fetch; URL from search results. Other models foll
 
 [[sources]]
 url = "https://products.geappliances.com/appliance/gea-specs/GFW148SSMWW/support"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: GE and GE Profile"
 checked = 2026-11-28

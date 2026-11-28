@@ -6,9 +6,11 @@ category = "boiler"
 extends = "boiler"
 fuel = ["gas", "propane"]
 status = "current"
-model_patterns = ["IP###S", "IP######C", "I150SN"]
-model_examples = ["i150SN", "IP199199C", "IP150199C", "IP199S", "IP060S"]
 description = "Rinnai I-Series and I-Series+ condensing boilers, in heat-only (Solo) and combi versions."
+model_patterns = ["IP###S", "IP######C"]
+unconfirmed_patterns = ["I150SN"]
+pattern_sources = ["https://www.rinnai.us/residential/i-series-plus", "https://www.rinnai.us/residential/product-detail/i150sn"]
+model_examples = ["IP199199C", "IP150199C", "IP199S", "IP060S", "i150SN"]
 
 [[manuals]]
 kind = "product-page"

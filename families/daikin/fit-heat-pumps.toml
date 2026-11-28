@@ -7,7 +7,8 @@ extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
 model_patterns = ["DH#VS*"]
-model_examples = ["DH9VS", "DH7VS", "DH6VS"]
+pattern_sources = ["https://daikincomfort.com/products/heating-cooling/whole-home-systems/heat-pumps"]
+model_examples = ["DH6VSA2410A", "DH7VSA3610A", "DH9VSA361CA", "DH9VSA6010A"]
 description = "Daikin FIT inverter-driven split heat pumps, including the Aurora cold-climate model."
 
 [[manuals]]

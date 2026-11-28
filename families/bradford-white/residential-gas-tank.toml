@@ -6,8 +6,10 @@ category = "water-heater-tank"
 extends = "water-heater"
 fuel = ["gas", "propane"]
 status = "current"
-model_patterns = ["RG*", "URG*", "RC2*"]
-model_examples = ["RG240T6N", "RG2PV50S6N19", "URG250T6N", "RC2PV50H6N"]
+model_patterns = ["RG1*", "RG2*", "URG1*", "URG2*"]
+unconfirmed_patterns = ["RC2P*"]
+pattern_sources = ["https://www.bradfordwhite.com/gas-water-heaters/"]
+model_examples = ["RG240T6N", "RG2PV50S6N19", "RG2DV50H6N", "URG250T6N", "URG2PDV50S6N", "RC2PV50H6N"]
 description = "Atmospheric, power vent and direct vent gas storage heaters, plus the eF high efficiency and ultra low NOx versions."
 
 [[manuals]]

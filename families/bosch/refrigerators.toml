@@ -5,6 +5,10 @@ name = "Bosch refrigerators (100, 500, 800 and Benchmark series)"
 category = "refrigerator"
 status = "current"
 description = "French door, bottom freezer and single door models."
+model_patterns = ["B36C@##*", "B36F@##*", "B30IB###*", "B36IT###*"]
+unconfirmed_patterns = ["B24C@##*", "B30IR###*"]
+pattern_sources = ["https://data.energystar.gov/resource/p5st-her9.json"]
+model_examples = ["B36CL81ENW", "B30IB100SP", "B36CL84ENG", "B30IB900SP", "B36IT900NP"]
 
 [[manuals]]
 kind = "product-page"
@@ -43,4 +47,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.bosch-home.com/us/en/category-page/refrigerators/accessories-and-water-filters"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/p5st-her9.json"
+title = "ENERGY STAR Certified Residential Refrigerators, brand filter: Bosch"
 checked = 2026-11-28

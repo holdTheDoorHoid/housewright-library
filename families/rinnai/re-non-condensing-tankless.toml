@@ -6,6 +6,10 @@ category = "water-heater-tankless"
 extends = "tankless-water-heater"
 fuel = ["gas", "propane"]
 status = "current"
+model_patterns = ["REUVE####FFDUS*"]
+unconfirmed_patterns = ["RE###@@"]
+pattern_sources = ["https://media.rinnai.us/salsify_asset/s-15b74aa5-ad50-4bca-8472-3ad046ca968d/REi-SP%20Non%20Condensing%20Residential%20Indoor%20Spec%20Sheet.pdf", "https://www.rinnai.us/residential/re-model-series"]
+model_examples = ["REU-VE2737FFD-US", "REU-VE2432FFD-US", "REU-VE2125FFD-US", "REU-VE1720FFD-US"]
 description = "Rinnai non-condensing tankless series."
 
 [[manuals]]
@@ -55,4 +59,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.rinnai.us/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://media.rinnai.us/salsify_asset/s-15b74aa5-ad50-4bca-8472-3ad046ca968d/REi-SP%20Non%20Condensing%20Residential%20Indoor%20Spec%20Sheet.pdf"
+title = "RE indoor spec sheet (model to REU number)"
 checked = 2026-11-28

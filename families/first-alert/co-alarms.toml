@@ -4,7 +4,7 @@ brand = "first-alert"
 name = "First Alert carbon monoxide and combination alarms"
 category = "co-alarm"
 status = "current"
-model_examples = ["CO400", "CO605", "CO615", "CO710", "CO3-B01-T", "CO3-P01-T", "SC2-B10-T", "PRC710", "SC9120B"]
+model_examples = ["CO400", "CO605", "CO615", "CO710", "CO3-B01", "CO3-P01", "SC2-B10"]
 description = "Stand-alone CO alarms (battery, plug-in and tabletop) and smoke plus CO combination alarms; examples are model numbers listed on the maker's collection pages."
 
 [[manuals]]

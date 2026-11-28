@@ -6,6 +6,9 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
+model_patterns = ["TDHM@*", "TUHM@*", "TDD2@*", "TUD2@*", "S8B1*", "S8V2*", "S8X1*", "S8X2*", "S9B1*", "S9V2*", "S9X1*", "S9X2*", "S9VM*", "L8V1*", "L8X1*", "L9X1*"]
+pattern_sources = ["https://www.trane.com/residential/en/products/furnaces/"]
+model_examples = ["TDHMB060BCV3VB", "TUHMD120ACV5VB", "S9X1B040D3PSBB", "S8V2B060M4PCAA", "S8X1B040M2PSCA", "L9X1A050U3VS"]
 description = "Trane residential gas furnaces, topped by the 96 Modulating Variable Speed model rated up to 97.3 percent AFUE."
 
 [[manuals]]

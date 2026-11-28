@@ -6,6 +6,10 @@ category = "water-heater-tank"
 extends = "water-heater"
 fuel = ["gas", "propane"]
 status = "current"
+model_patterns = ["GHX##*", "GP8##@@PCSL*"]
+unconfirmed_patterns = ["GP8##MTPDT*", "GP6##@TVIT*"]
+pattern_sources = ["https://www.statewaterheaters.com/residential/water-heaters/gas-tank/"]
+model_examples = ["GHX-34-130-N 200", "GHX-50-175-P 201", "GHX-50-199-N 200", "GP8-50-YXPCSL 120", "GP8-40-HRPCSL 121", "GP8-75-MTPDT 400", "GP6-50-YTVIT 130"]
 description = "State gas storage heaters including Premier Force, Premier Low NOx and Polaris condensing models."
 
 [[manuals]]

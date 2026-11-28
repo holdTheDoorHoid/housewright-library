@@ -5,6 +5,10 @@ name = "Whirlpool front-load washers"
 category = "washer"
 status = "current"
 description = "Whirlpool front-load washing machines, including models with a Clean Washer cycle."
+model_patterns = ["WFW####@*"]
+unconfirmed_patterns = ["WFW##@@@*", "WFW###@@*", "WFH####@*", "WFC###@@*"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
+model_examples = ["WFW4124VJ", "WFW4124VW"]
 
 [[manuals]]
 kind = "manual-search"
@@ -40,8 +44,8 @@ source = "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_
 
 [[tasks]]
 key = "clean_drum"
-schedule = { kind = "fixed", every = "1 month" }
-note = "The maker asks for the cleaning routine monthly or every 30 loads, whichever comes first."
+schedule = { kind = "usage", meter = "loads", threshold = 30.0, or_every = "1 month" }
+note = "Whirlpool asks for the cleaning routine every 30 loads or monthly, whichever comes first; the generic schedule is 40 loads or 2 months."
 source = "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Cleaning_and_Care/Removing_Odors_from_the_Interior_of_a_Washer"
 
 [[sources]]
@@ -55,4 +59,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.whirlpool.com/owners.html"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: Whirlpool"
 checked = 2026-11-28

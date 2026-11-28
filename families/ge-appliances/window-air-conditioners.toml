@@ -5,6 +5,9 @@ name = "GE window and room air conditioners"
 category = "window-ac"
 status = "current"
 description = "GE window-mounted room air conditioners."
+unconfirmed_patterns = ["AHTR##@@@#", "PHNT##@@@#"]
+pattern_sources = ["https://data.energystar.gov/resource/5xn2-dv4h.json"]
+model_examples = ["AHTR10ACH2", "AHTR12ACH2", "PHNT10CCH1", "PHNT12CCH1"]
 
 [[manuals]]
 kind = "support-page"
@@ -25,4 +28,9 @@ source = "https://www.geappliances.com/ge/lifestyles/preparing-air-conditioner-f
 [[sources]]
 url = "https://www.geappliances.com/ge/lifestyles/preparing-air-conditioner-for-summer"
 title = "GE room air conditioner seasonal prep"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/5xn2-dv4h.json"
+title = "ENERGY STAR room air conditioners dataset, brand filter GE"
 checked = 2026-11-28

@@ -6,8 +6,9 @@ category = "water-heater-tankless"
 extends = "tankless-water-heater"
 fuel = ["gas", "propane"]
 status = "current"
-model_patterns = ["EZ*"]
-model_examples = ["EZ98", "EZ111", "EZTR75"]
+unconfirmed_patterns = ["GQC####WXFF*"]
+pattern_sources = ["https://noritz.com/ez-series", "https://data.energystar.gov/resource/6sbi-yuk2.json"]
+model_examples = ["GQ-C2860WX-FF US", "GQ-C2861WX-FF US", "GQ-C3260WX-FF US", "GQ-C3261WX-FF US"]
 description = "Noritz residential EZ tankless line (EZ98, EZ111) sold as direct tank replacements, plus EZTR bundles that ship with venting and valve kits."
 
 [[manuals]]
@@ -61,4 +62,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://noritz.com/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6sbi-yuk2.json"
+title = "ENERGY STAR gas water heaters, brand filter Noritz"
 checked = 2026-11-28

@@ -5,6 +5,8 @@ name = "Speed Queen front-load and top-load washers"
 category = "washer"
 status = "current"
 description = "Speed Queen residential front-load and top-load washing machines."
+unconfirmed_patterns = ["LWN6ZR*###T*"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
 
 [[manuals]]
 kind = "manual-search"
@@ -31,4 +33,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://speedqueen.com/warranty-check/"
 title = "Linked official page; loads, checked at review (link only)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: Speed Queen"
 checked = 2026-11-28

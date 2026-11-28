@@ -7,6 +7,7 @@ extends = "tankless-water-heater"
 fuel = ["gas", "propane"]
 status = "current"
 model_patterns = ["NPE###A2"]
+pattern_sources = ["https://www.navieninc.com/series/npe-a2"]
 model_examples = ["NPE-180A2", "NPE-210A2", "NPE-240A2"]
 description = "Navien condensing tankless line with built-in recirculation, indoor or outdoor wall mount."
 

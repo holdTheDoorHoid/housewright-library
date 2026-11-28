@@ -6,8 +6,11 @@ category = "boiler"
 extends = "boiler"
 fuel = ["gas"]
 status = "current"
-model_examples = ["Greenstar 79", "Greenstar 100", "Greenstar 151", "Greenstar 131 Combi"]
 description = "95 percent AFUE condensing gas boilers, heating-only or combi, wall-hung or floor-standing."
+model_patterns = ["GREENSTAR##*"]
+unconfirmed_patterns = ["ZBR###", "ZWB###", "KBR###", "KWB###"]
+pattern_sources = ["https://www.bosch-homecomfort.com/us/en/ocs/residential/greenstar-boilers-1098954-p/", "https://data.energystar.gov/resource/6rww-hpns.json"]
+model_examples = ["Greenstar 79", "Greenstar 100", "Greenstar 151", "Greenstar 131 Combi", "ZBR 28-3", "KBR 28-3"]
 
 [[manuals]]
 kind = "product-page"
@@ -60,4 +63,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.bosch-homecomfort.com/us/en/residential/technical-documentation/spare-parts-diagrams/"
 title = "Opened at review"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6rww-hpns.json"
+title = "ENERGY STAR boilers dataset, brand filter Bosch"
 checked = 2026-11-28

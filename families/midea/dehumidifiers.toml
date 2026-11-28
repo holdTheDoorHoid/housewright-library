@@ -5,7 +5,9 @@ name = "Midea Cube and MAD series dehumidifiers"
 category = "dehumidifier"
 status = "current"
 description = "Midea portable dehumidifiers sold in the US; the cited manual covers the 2024 Cube models MAD20S1QWT, MAD35S1QWT and MAD50S1QWT."
-model_examples = ["MAD20S1QWT", "MAD35S1QWT", "MAD50S1QWT"]
+unconfirmed_patterns = ["MAD##*"]
+pattern_sources = ["https://data.energystar.gov/resource/mgiu-hu4z.json"]
+model_examples = ["MAD20S1QWT", "MAD35S1QWT-A", "MAD50S1QWT-A", "MAD22S1WWT"]
 
 [[manuals]]
 kind = "manual-pdf"
@@ -17,4 +19,9 @@ note = "Link confirmed live (application/pdf) by HEAD request at review; content
 [[sources]]
 url = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/dehumidifiers/mad20s1qwt/MAD20S1QWT-2024-Cube-Manual.pdf"
 title = "Midea Cube manual"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/mgiu-hu4z.json"
+title = "ENERGY STAR dehumidifiers dataset, brand filter Midea"
 checked = 2026-11-28

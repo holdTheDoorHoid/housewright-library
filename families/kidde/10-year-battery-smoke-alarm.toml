@@ -6,6 +6,7 @@ category = "smoke-alarm"
 fuel = ["battery"]
 status = "current"
 model_patterns = ["20SD10"]
+pattern_sources = ["https://www.kidde.com/products/smoke-alarms/smoke-alarm-10-year-battery-powered", "https://www.kidde.com/products/smoke-alarms"]
 model_examples = ["20SD10"]
 description = "Battery-powered smoke alarm with a sealed battery meant to last as long as the alarm."
 
@@ -49,4 +50,8 @@ checked = 2026-11-28
 [[sources]]
 url = "https://brand.kidde.com/m/46fc0720d3d7e5d4/original/UG_DETECT_5in_DC_EN.pdf"
 title = "User guide (PDF, not fetched)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/products/smoke-alarms"
 checked = 2026-11-28

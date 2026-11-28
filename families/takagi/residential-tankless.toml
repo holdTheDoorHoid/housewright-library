@@ -6,6 +6,8 @@ category = "water-heater-tankless"
 extends = "tankless-water-heater"
 fuel = ["gas", "propane"]
 status = "current"
+model_patterns = ["TK###X3*", "TK###P*", "TK###C*"]
+pattern_sources = ["https://www.takagi.com/support/manuals"]
 model_examples = ["TK-540X3-NIH", "TK-340X3-PIH", "TK-240X3-NEH", "TK-540P-NIH", "TK-110C-NI", "TK-310C-NI", "TK-510C-NI"]
 description = "Condensing X3 and P series and non-condensing concentric-vent C series (natural gas or propane versions), plus older T-series units."
 

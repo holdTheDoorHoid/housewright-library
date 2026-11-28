@@ -7,6 +7,8 @@ extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
 model_patterns = ["YZT##*"]
+pattern_sources = ["https://york.bosch-hcgroup.com/residential-equipment/heating-and-cooling/split-system-heat-pumps/yzt_ds/yzt-19-seer-two-stage-heat-pump", "https://data.energystar.gov/resource/3m3x-a2hy.json"]
+model_examples = ["YZT24B21", "YZT36B21", "YZT48B21", "YZT60B21"]
 description = "Affinity Series two-stage split heat pump, 18+ SEER2 (19 SEER on the older scale), sizes YZT24 to YZT60."
 
 [[manuals]]
@@ -42,4 +44,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://york.bosch-hcgroup.com/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/3m3x-a2hy.json"
+title = "ENERGY STAR ducted heat pumps dataset, filtered to York"
 checked = 2026-11-28

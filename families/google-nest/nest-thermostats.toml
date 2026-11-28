@@ -6,6 +6,9 @@ category = "thermostat"
 fuel = ["hardwired", "battery"]
 status = "current"
 description = "Google Nest Wi-Fi thermostats."
+unconfirmed_patterns = ["GA01334-@@", "GA02081-@@", "GA02082-@@", "GA02083-@@", "GA02180-@@", "GA03000-@@", "GA05169-@@", "GA05171-@@", "GA05551-@@", "GA05557-@@", "GA05560-@@", "T3###@@"]
+pattern_sources = ["https://data.energystar.gov/resource/7p2p-wkbf.json"]
+model_examples = ["GA05169-US", "GA01334-US", "GA02081-US", "T3016US", "T3007ES"]
 
 [[manuals]]
 kind = "support-page"
@@ -21,4 +24,9 @@ source = "https://support.google.com/googlehome/answer/9297548?hl=en"
 [[sources]]
 url = "https://support.google.com/googlehome/answer/9297548?hl=en"
 title = "Batteries for Nest products"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/7p2p-wkbf.json"
+title = "ENERGY STAR smart thermostats dataset, brand filter Google Nest"
 checked = 2026-11-28

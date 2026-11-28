@@ -5,6 +5,9 @@ name = "Maytag top-load washers"
 category = "washer"
 status = "current"
 description = "Maytag top-load washing machines."
+model_patterns = ["MVW####@*"]
+unconfirmed_patterns = ["MVWB###@*"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
 
 [[manuals]]
 kind = "support-page"
@@ -16,4 +19,9 @@ note = "page blocked automated fetch; URL from search results. Each model has it
 
 [[sources]]
 url = "https://www.maytag.com/owners-center-pdp.MVWC200BW.html"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: Maytag"
 checked = 2026-11-28

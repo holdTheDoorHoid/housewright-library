@@ -6,7 +6,8 @@ category = "central-ac"
 extends = "central-ac"
 fuel = ["electric"]
 status = "current"
-model_examples = ["UA19AY", "UA16AZ", "RA15AY", "RA14AZ", "WA14AZ"]
+unconfirmed_patterns = ["UA1#@@*", "RA1#@@*", "WA1#@@*", "WSA1#@@*"]
+pattern_sources = ["https://www.ruud.com/products/hvac/air_conditioners/"]
 description = "Ruud Endeavor Line air conditioners from Choice to Ultra, 13.4 to 20 SEER2."
 
 [[manuals]]

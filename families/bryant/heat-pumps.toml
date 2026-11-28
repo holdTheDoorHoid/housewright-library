@@ -6,7 +6,10 @@ category = "heat-pump"
 extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
-model_examples = ["293VAN", "291VAN", "249VAN", "248TAN", "246SAN", "235SAN"]
+model_patterns = ["29#VAN*", "24#@AN*", "23#SAN*"]
+unconfirmed_patterns = ["37MUHA*", "37MURA*"]
+pattern_sources = ["https://www.bryant.com/en/us/products/heat-pumps/", "https://data.energystar.gov/resource/3m3x-a2hy.json"]
+model_examples = ["37MUHAQ18AA3", "37MUHAQ24AA3", "37MURAQ24AA3"]
 description = "Bryant split-system heat pumps; Coastal versions end in C."
 
 [[manuals]]
@@ -49,4 +52,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.bryant.com/en/us/current-owners/warranty-information/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/3m3x-a2hy.json"
+title = "ENERGY STAR ducted heat pumps dataset, filtered to Bryant"
 checked = 2026-11-28

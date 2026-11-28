@@ -6,6 +6,10 @@ category = "water-heater-tankless"
 extends = "tankless-water-heater"
 fuel = ["gas", "propane"]
 status = "current"
+model_patterns = ["REUNB####FFUS*"]
+unconfirmed_patterns = ["REUNBP####FFUS*", "RX###I@"]
+pattern_sources = ["https://media.rinnai.us/salsify_asset/s-dcfb777a-c5b8-461e-9e00-9e6770e6b5eb/100000883%20SENSEI%20RX%20Residential%20Condensing%20Spec%20Sheet.pdf", "https://www.rinnai.us/residential/sensei-rx", "https://data.energystar.gov/resource/6sbi-yuk2.json"]
+model_examples = ["REU-NB2024FF-US", "REU-NB2530FF-US", "REU-NB2934FF-US", "REU-NB3237FF-US", "REU-NBP2530FF-US"]
 description = "Rinnai condensing tankless line including the Sensei RX and RXP series."
 
 [[manuals]]
@@ -79,4 +83,14 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.rinnai.us/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6sbi-yuk2.json"
+title = "ENERGY STAR gas water heaters, brand filter Rinnai"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://media.rinnai.us/salsify_asset/s-dcfb777a-c5b8-461e-9e00-9e6770e6b5eb/100000883%20SENSEI%20RX%20Residential%20Condensing%20Spec%20Sheet.pdf"
+title = "SENSEI RX spec sheet (model to REU number)"
 checked = 2026-11-28

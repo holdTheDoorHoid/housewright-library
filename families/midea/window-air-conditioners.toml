@@ -5,7 +5,9 @@ name = "Midea U-shaped and standard window air conditioners"
 category = "window-ac"
 status = "current"
 description = "Midea window units including the U-shaped inverter models."
-model_examples = ["MAW08V1DWT", "MAW10V1DWT", "MAW12V1DWT", "MAW10S1DWBL"]
+unconfirmed_patterns = ["MAW##*"]
+pattern_sources = ["https://data.energystar.gov/resource/5xn2-dv4h.json"]
+model_examples = ["MAW08V1QWT", "MAW10U1QWT", "MAW12S1KWT-A", "MAW14RV1CWT"]
 
 [[manuals]]
 kind = "manual-pdf"
@@ -29,4 +31,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/maw10s1dwbl/MAW10S1DWBL-User-Guide.pdf"
 title = "MAW10S1DWBL user guide"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/5xn2-dv4h.json"
+title = "ENERGY STAR room air conditioners dataset, brand filter Midea"
 checked = 2026-11-28

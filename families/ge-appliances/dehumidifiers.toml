@@ -5,6 +5,9 @@ name = "GE dehumidifiers (including ENERGY STAR models with pump)"
 category = "dehumidifier"
 status = "current"
 description = "GE portable dehumidifiers such as the APER50LZ, an ENERGY STAR model with a built-in pump."
+unconfirmed_patterns = ["APER##@@"]
+pattern_sources = ["https://products.geappliances.com/appliance/gea-specs/APER50LZ/support"]
+model_examples = ["APER50LZ"]
 
 [[manuals]]
 kind = "support-page"

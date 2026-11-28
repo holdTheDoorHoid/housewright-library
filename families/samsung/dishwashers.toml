@@ -5,6 +5,10 @@ name = "Samsung dishwashers"
 category = "dishwasher"
 status = "current"
 description = "Samsung dishwashers with either a twist-lock fine filter or a handle-lock micro filter, depending on model."
+model_patterns = ["DW80*", "DW70*"]
+unconfirmed_patterns = ["DW90*"]
+pattern_sources = ["https://data.energystar.gov/resource/q8py-6w3f.json"]
+model_examples = ["DW70H83YETR", "DW70H83YEUR"]
 
 [[manuals]]
 kind = "support-page"
@@ -25,4 +29,9 @@ source = "https://www.samsung.com/us/support/answer/ANS10002330/"
 [[sources]]
 url = "https://www.samsung.com/us/support/answer/ANS10002330/"
 title = "Routine and deep clean your Samsung dishwasher (Samsung US)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/q8py-6w3f.json"
+title = "ENERGY STAR Certified Residential Dishwashers, brand filter: Samsung"
 checked = 2026-11-28

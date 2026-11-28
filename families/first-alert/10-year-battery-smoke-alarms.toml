@@ -5,8 +5,9 @@ name = "First Alert 10-year sealed battery smoke alarms (SM210, SM2-B10, P1210E)
 category = "smoke-alarm"
 fuel = ["battery"]
 status = "current"
-model_patterns = ["SM210", "SM210V", "SM210L", "SM2-B10", "P1210E"]
-model_examples = ["SM210", "SM210V", "SM210L", "SM2-B10", "P1210E"]
+unconfirmed_patterns = ["SM210*", "SM2B10*", "P1210E"]
+pattern_sources = ["https://www.firstalert.com/products/10-year-battery-smoke-alarm-1", "https://www.firstalert.com/products/10-year-battery-smoke-alarm-with-slim-profile-design", "https://www.firstalert.com/products/10-year-battery-photoelectric-smoke-alarm-with-slim-profile-and-safety-path-light"]
+model_examples = ["SM210", "SM210L", "SM2-B10", "P1210E"]
 description = "Battery-only smoke alarms whose lithium battery is sealed in for the alarm's ten-year life, so the whole unit is replaced rather than the battery."
 
 [[manuals]]

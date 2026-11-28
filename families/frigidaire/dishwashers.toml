@@ -5,6 +5,10 @@ name = "Frigidaire dishwashers"
 category = "dishwasher"
 status = "current"
 description = "Frigidaire dishwashers with a coarse filter and cylinder fine filter."
+model_patterns = ["FFBD####@@*", "FDS@####*"]
+unconfirmed_patterns = ["FDP@####*"]
+pattern_sources = ["https://data.energystar.gov/resource/q8py-6w3f.json"]
+model_examples = ["FFBD1831UB", "FFBD1831US"]
 
 [[manuals]]
 kind = "support-page"
@@ -30,4 +34,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://owner.frigidaire.com/support-articles/article/1928381-dishwasher-odors"
 title = "Frigidaire dishwasher odors"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/q8py-6w3f.json"
+title = "ENERGY STAR Certified Residential Dishwashers, brand filter: Frigidaire"
 checked = 2026-11-28

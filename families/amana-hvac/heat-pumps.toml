@@ -7,7 +7,8 @@ extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
 model_patterns = ["AZV#S*", "ALZ@#@*"]
-model_examples = ["AZV6S", "AZV7S", "AZV9S", "ALZT7C", "ALZS5B", "ALZS4B", "ALZS4N"]
+pattern_sources = ["https://www.amana-hac.com/products/heat-pumps"]
+model_examples = ["AZV6SA2410A", "AZV6SA6010A", "AZV7SA3610A", "AZV7SA4810A"]
 description = "Amana S-Series inverter heat pumps, the ALZT7C two-stage model and the ALZS R-32 split-system heat pumps."
 
 [[manuals]]

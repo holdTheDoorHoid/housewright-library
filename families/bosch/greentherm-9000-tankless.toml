@@ -6,7 +6,9 @@ category = "water-heater-tankless"
 extends = "tankless-water-heater"
 fuel = ["gas"]
 status = "discontinued"
-model_examples = ["T9900i SE 199", "T9900 SE 160", "T9800 SE 199", "T9800 SEO 160"]
+model_patterns = ["T9800SE###", "T9800SEO###", "T9900SE###", "T9900ISE###"]
+pattern_sources = ["https://www.bosch-homecomfort.com/us/media/country_pool/documents/parts-diagrams/tankless-spare-parts-diagrams/t9800_spare_parts_07.2023.pdf", "https://www.bosch-homecomfort.com/us/media/country_pool/documents/parts-diagrams/tankless-spare-parts-diagrams/6720609554_t9800seo_parts_09.2022.pdf", "https://www.bosch-homecomfort.com/us/media/country_pool/documents/parts-diagrams/tankless-spare-parts-diagrams/t9900_spare_parts_07.2023.pdf", "https://data.energystar.gov/resource/6sbi-yuk2.json"]
+model_examples = ["T9900iSE 199", "T9900 SE 160", "T9800 SE 199", "T9800 SEO 160"]
 description = "Bosch Home Comfort files the Greentherm 9000 under its discontinued water heating products; manuals and FAQs stay online."
 
 [[manuals]]
@@ -52,4 +54,24 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.bosch-homecomfort.com/us/en/residential/service-support/discontinued-products/discontinued-water-heating-products/greentherm-9000/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.bosch-homecomfort.com/us/media/country_pool/documents/parts-diagrams/tankless-spare-parts-diagrams/t9800_spare_parts_07.2023.pdf"
+title = "Greentherm 9800 SE spare parts list (PDF)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.bosch-homecomfort.com/us/media/country_pool/documents/parts-diagrams/tankless-spare-parts-diagrams/6720609554_t9800seo_parts_09.2022.pdf"
+title = "Greentherm 9800 SEO spare parts list (PDF)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.bosch-homecomfort.com/us/media/country_pool/documents/parts-diagrams/tankless-spare-parts-diagrams/t9900_spare_parts_07.2023.pdf"
+title = "Greentherm 9900 spare parts list (PDF)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6sbi-yuk2.json"
+title = "ENERGY STAR gas water heaters, brand filter Bosch"
 checked = 2026-11-28

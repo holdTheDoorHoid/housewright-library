@@ -5,6 +5,9 @@ name = "LG PuriCare dehumidifiers"
 category = "dehumidifier"
 status = "current"
 description = "LG PuriCare portable dehumidifiers with washable filters, for example the 50 pint UD501KOG5 (now listed as discontinued)."
+unconfirmed_patterns = ["UD###@@@#", "DT###@@@#"]
+pattern_sources = ["https://www.lg.com/us/dehumidifiers/lg-ud501kog5-50-pint-dehumidifier", "https://data.energystar.gov/resource/mgiu-hu4z.json"]
+model_examples = ["UD501KOG5", "DT251BWR0", "DT351BWR0", "DT501BKR0"]
 
 [[manuals]]
 kind = "product-page"
@@ -36,4 +39,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.lg.com/us/support/help-library/lg-dehumidifier-general-usage--20150768174494"
 title = "LG dehumidifier general usage"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/mgiu-hu4z.json"
+title = "ENERGY STAR dehumidifiers dataset, brand filter LG"
 checked = 2026-11-28

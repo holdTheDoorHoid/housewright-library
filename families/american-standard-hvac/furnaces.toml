@@ -6,7 +6,10 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
-model_examples = ["ADHMB060CCV3VA", "AUHMB080CCV3VA", "ADHMC100CCV4VA", "AUHMD120CCV5VA"]
+model_patterns = ["ADHM@*", "AUHM@*", "ADD2@*", "AUD2@*", "S8B1*", "S8V2*", "S8X1*", "S8X2*", "S9B1*", "S9V2*", "S9X1*", "S9X2*", "S9VM*", "L8X1*", "L9X1*"]
+unconfirmed_patterns = ["L8V1*"]
+pattern_sources = ["https://www.americanstandardair.com/products/furnaces/"]
+model_examples = ["ADHMB060CCV3VA", "AUHMB080CCV3VA", "ADHMC100CCV4VA", "AUHMD120CCV5VA", "AUD2B060A9V3VB", "S9X1B040D3PSBA", "S8V2B060M4PCBA", "L8X1A055U3XS"]
 description = "American Standard single-stage, two-stage and modulating gas furnaces, topped by the Platinum 95."
 
 [[manuals]]

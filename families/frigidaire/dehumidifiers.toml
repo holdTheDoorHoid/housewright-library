@@ -5,6 +5,9 @@ name = "Frigidaire dehumidifiers (25 to 70 pint)"
 category = "dehumidifier"
 status = "current"
 description = "Frigidaire portable dehumidifiers, some with built-in pump."
+unconfirmed_patterns = ["FFAD####@#", "FHD@####@#"]
+pattern_sources = ["https://www.frigidaire.com/Owner-Center/Product-Support/FFAD5033W1", "https://data.energystar.gov/resource/mgiu-hu4z.json"]
+model_examples = ["FFAD5033W1", "FHDD5033Y1", "FHDP5033Y1", "FHDD2234W1"]
 
 [[manuals]]
 kind = "support-page"
@@ -56,4 +59,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://owner.frigidaire.com/support-articles/article/1838728-dehumidifiers-error-code-guide"
 title = "Dehumidifier error code guide"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/mgiu-hu4z.json"
+title = "ENERGY STAR dehumidifiers dataset, brand filter Frigidaire"
 checked = 2026-11-28

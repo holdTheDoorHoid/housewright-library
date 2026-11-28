@@ -6,6 +6,9 @@ category = "thermostat"
 fuel = ["hardwired"]
 status = "current"
 description = "Amazon-branded low-voltage Wi-Fi thermostat set up through the Alexa app."
+unconfirmed_patterns = ["S6ED3R"]
+pattern_sources = ["https://data.energystar.gov/resource/7p2p-wkbf.json"]
+model_examples = ["S6ED3R"]
 
 [[manuals]]
 kind = "support-page"
@@ -34,3 +37,8 @@ url = "https://www.amazon.com/Amazon-Smart-Thermostat/dp/B08J4C8871"
 checked = 2026-11-28
 unverified = true
 note = "source blocked automated fetch at review (WebFetch 503, HEAD 405)"
+
+[[sources]]
+url = "https://data.energystar.gov/resource/7p2p-wkbf.json"
+title = "ENERGY STAR smart thermostats dataset, brand filter Amazon"
+checked = 2026-11-28

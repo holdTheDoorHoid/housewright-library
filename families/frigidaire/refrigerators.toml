@@ -5,6 +5,10 @@ name = "Frigidaire refrigerators"
 category = "refrigerator"
 status = "current"
 description = "Frigidaire refrigerators using PureSource filters."
+model_patterns = ["EFR###*", "FRTE####@@*", "FRPE####@@*", "FRAE####@@*", "FRBE####@@*", "FRTI####@@*", "FFH@####*", "FFP@####*", "FRF@####*"]
+unconfirmed_patterns = ["FFU@####@@*", "GRFN####*", "GRMC####*", "GRSS####*", "PRMC####*"]
+pattern_sources = ["https://data.energystar.gov/resource/p5st-her9.json"]
+model_examples = ["EFR107-B-BLACK-COM", "FRAE1626AW", "FRTI1835AB", "FFUE0736AW", "FFPE4533UM", "FRFN1801AF"]
 
 [[manuals]]
 kind = "support-page"
@@ -34,4 +38,9 @@ note = "Blocked automated fetch at review."
 [[sources]]
 url = "https://owner.frigidaire.com/support-articles/article/1847717-refrigerators-how-often-should-i-change-my-water-filter-"
 title = "Frigidaire owner article on water filter changes"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/p5st-her9.json"
+title = "ENERGY STAR Certified Residential Refrigerators, brand filter: Frigidaire"
 checked = 2026-11-28

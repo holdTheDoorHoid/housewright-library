@@ -5,6 +5,9 @@ name = "Frigidaire window and room air conditioners"
 category = "window-ac"
 status = "current"
 description = "Frigidaire window-mounted room air conditioners."
+unconfirmed_patterns = ["FHW@###@@#", "GHW@###@@#"]
+pattern_sources = ["https://data.energystar.gov/resource/5xn2-dv4h.json"]
+model_examples = ["FHWW085WE1", "FHWC055TF1", "GHWQ083WC1", "GHWW085TE1"]
 
 [[manuals]]
 kind = "support-page"
@@ -20,4 +23,9 @@ source = "https://owner.frigidaire.com/support-articles/article/1847753-room-air
 [[sources]]
 url = "https://owner.frigidaire.com/support-articles/article/1847753-room-air-conditioners-how-do-i-clean-my-air-conditioner-s-air-filter-"
 title = "Room air conditioner filter article"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/5xn2-dv4h.json"
+title = "ENERGY STAR room air conditioners dataset, brand filter Frigidaire"
 checked = 2026-11-28

@@ -6,6 +6,9 @@ category = "central-ac"
 extends = "central-ac"
 fuel = ["electric"]
 status = "current"
+model_patterns = ["5A7A#*", "5A7C#*", "5A7V#*"]
+pattern_sources = ["https://www.americanstandardair.com/products/air-conditioners/"]
+model_examples = ["5A7A3018A1000A", "5A7A6024A1000A", "5A7C3036A3000A", "5A7V0X24A1000A"]
 description = "Silver, Platinum and AccuComfort variable-speed central air conditioners."
 
 [[manuals]]

@@ -5,6 +5,10 @@ name = "KitchenAid refrigerators"
 category = "refrigerator"
 status = "current"
 description = "KitchenAid refrigerators with dispensers that take everydrop water filters."
+model_patterns = ["KRFF###*", "KBSD###*", "KBFN###*", "KRFC###*", "KRMF###@*", "KBBL###*", "KRBL###*", "KRBR###*", "KRQC###*", "KRSF###*", "KBBR###*"]
+unconfirmed_patterns = ["KRSC###*", "KRBX###*", "KBBX###*"]
+pattern_sources = ["https://data.energystar.gov/resource/p5st-her9.json"]
+model_examples = ["KRFF336SPS", "KBBX102MPA", "KRFF436SBE", "KRMF436SBE"]
 
 [[manuals]]
 kind = "support-page"
@@ -36,4 +40,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://producthelp.kitchenaid.com/Refrigeration/Water_Filter_Information/Product_Assistance/EveryDrop_Water_Filter_Questions"
 title = "KitchenAid: everydrop water filter questions"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/p5st-her9.json"
+title = "ENERGY STAR Certified Residential Refrigerators, brand filter: KitchenAid"
 checked = 2026-11-28

@@ -6,7 +6,8 @@ category = "central-ac"
 extends = "central-ac"
 fuel = ["electric"]
 status = "current"
-model_examples = ["GLXS4B", "GLXS4M", "GLXS5B", "GXV6S", "GXV9S", "GLXT7C"]
+unconfirmed_patterns = ["GLX@#@*", "GXV#S*"]
+pattern_sources = ["https://www.goodmanmfg.com/products/air-conditioners"]
 description = "Goodman split-system air conditioners, including R-32 models."
 
 [[manuals]]

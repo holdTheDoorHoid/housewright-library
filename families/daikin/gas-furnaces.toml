@@ -6,8 +6,10 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
-model_patterns = ["DR##@@*"]
-model_examples = ["DR97MC", "DR96TC", "DR80TC"]
+model_patterns = ["DR9#@*"]
+unconfirmed_patterns = ["DD9#@*", "DR80@*"]
+pattern_sources = ["https://daikincomfort.com/products/heating-cooling/whole-home-systems/gas-furnaces", "https://data.energystar.gov/resource/i97v-e8au.json"]
+model_examples = ["DR97MC0803BN", "DR96TC0403BN", "DR96SC0603BU", "DD96SN0403BN"]
 description = "Daikin Comfort gas furnaces: DR97MC, DR96TC and DR80TC."
 
 [[manuals]]
@@ -37,4 +39,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://daikincomfort.com/products"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/i97v-e8au.json"
+title = "ENERGY STAR Certified Furnaces, brand filter: Daikin"
 checked = 2026-11-28

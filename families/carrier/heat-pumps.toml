@@ -7,7 +7,7 @@ extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
 model_patterns = ["27@@@#*"]
-model_examples = ["27VNA3", "27VNA1", "27VPA9", "27TPA8", "27SPA6", "27SCA5"]
+pattern_sources = ["https://www.carrier.com/residential/en/us/products/heat-pumps/"]
 description = "Carrier split-system heat pumps; model numbers start 27, with a Coastal version ending in C."
 
 [[manuals]]

@@ -6,6 +6,10 @@ category = "water-heater-tank"
 extends = "water-heater"
 fuel = ["gas", "propane"]
 status = "current"
+model_patterns = ["HPC@##@###"]
+unconfirmed_patterns = ["HDHE##*", "GCR##*", "GURL##*", "PCG##*", "GCBL##*", "HUR##*", "HWR##*", "GTP###*", "FMDV##*"]
+pattern_sources = ["https://www.hotwater.com/residential/water-heaters/gas-tank/"]
+model_examples = ["HPCX-50L 120", "HPCX-50L 121", "HPCT-40L 121", "HDHE-50 400", "GCR-40 410", "GURL-40 500"]
 description = "A. O. Smith gas storage heaters from ProLine atmospheric vent models to Vertex and Polaris condensing models."
 
 [[manuals]]

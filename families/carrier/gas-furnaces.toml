@@ -6,7 +6,10 @@ category = "furnace-gas"
 extends = "furnace"
 fuel = ["gas"]
 status = "current"
-model_examples = ["59MN7", "58TN0", "58CU0"]
+model_patterns = ["59CU#*", "59MN#*", "59SC#*", "59SP#*", "59SU#*", "59T@#*"]
+unconfirmed_patterns = ["58CU#*", "58T@#*"]
+pattern_sources = ["https://www.carrier.com/residential/en/us/products/furnaces/", "https://data.energystar.gov/resource/i97v-e8au.json"]
+model_examples = ["59MN7C060C17--14", "59TP7A060V17--16", "59SC6A026M14--10", "59TN7A060C17--16"]
 description = "Carrier gas furnaces sold in three tiers: Infinity, Performance and Comfort, with model numbers starting 58 or 59."
 
 [[manuals]]
@@ -69,4 +72,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.carrier.com/residential/en/us/homeowner-resources/warranty/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/i97v-e8au.json"
+title = "ENERGY STAR Certified Furnaces, brand filter: Carrier"
 checked = 2026-11-28

@@ -7,6 +7,9 @@ extends = "boiler"
 fuel = ["gas", "propane", "oil"]
 status = "current"
 description = "Peerless cast iron gas boilers (Series MI-x, MI-e, 63-x, 63, PSCII) and oil boilers (WBV, EC, WV-DV)."
+unconfirmed_patterns = ["WBV-E-##-###-W"]
+pattern_sources = ["https://data.energystar.gov/resource/6rww-hpns.json"]
+model_examples = ["WBV-E-03-060-W", "WBV-E-03-085-W", "WBV-E-04-095-W", "WBV-E-04-125-W"]
 
 [[manuals]]
 kind = "product-page"
@@ -47,4 +50,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.peerlessboilers.com/document_category/literature/"
 title = "Opened at review"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6rww-hpns.json"
+title = "ENERGY STAR boilers dataset, brand filter Peerless"
 checked = 2026-11-28

@@ -5,6 +5,9 @@ name = "LG dishwashers"
 category = "dishwasher"
 status = "current"
 description = "LG dishwashers with an inner filter and stainless steel mesh filter."
+model_patterns = ["LDN@*", "LDP@###*", "LDF@###*", "LDT@###*"]
+pattern_sources = ["https://data.energystar.gov/resource/q8py-6w3f.json", "https://www.lg.com/us/dishwashers"]
+model_examples = ["LDFN4542W", "LDPH7972S", "LDTH7972D"]
 
 [[manuals]]
 kind = "manual-search"
@@ -23,4 +26,14 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.lg.com/us/support/video-tutorials/cleaning-the-filter-dishwasher-CT10000009-20150210129262"
 title = "Cleaning the dishwasher filter"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/q8py-6w3f.json"
+title = "ENERGY STAR Certified Residential Dishwashers, brand filter: LG"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.lg.com/us/dishwashers"
+title = "LG US dishwashers listing"
 checked = 2026-11-28

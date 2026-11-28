@@ -5,6 +5,10 @@ name = "Maytag refrigerators"
 category = "refrigerator"
 status = "current"
 description = "Maytag full-size refrigerators and freezers; help articles live on producthelp.maytag.com."
+model_patterns = ["MRFF####*", "MBF####@@*", "MFT####@@*"]
+unconfirmed_patterns = ["MFF####@@*", "MBL####@@*"]
+pattern_sources = ["https://data.energystar.gov/resource/p5st-her9.json"]
+model_examples = ["MRFF4336TZ", "MRFF5336TZ"]
 
 [[manuals]]
 kind = "support-page"
@@ -58,3 +62,8 @@ url = "https://www.maytag.com/owners.html"
 checked = 2026-11-28
 unverified = true
 note = "source blocked automated fetch at review"
+
+[[sources]]
+url = "https://data.energystar.gov/resource/p5st-her9.json"
+title = "ENERGY STAR Certified Residential Refrigerators, brand filter: Maytag"
+checked = 2026-11-28

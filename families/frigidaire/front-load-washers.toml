@@ -5,6 +5,9 @@ name = "Frigidaire front-load washers"
 category = "washer"
 status = "current"
 description = "Frigidaire and Frigidaire Affinity front-load washing machines."
+unconfirmed_patterns = ["FWFX##@#@@"]
+pattern_sources = ["https://data.energystar.gov/resource/bghd-e2wd.json"]
+model_examples = ["FWFX22D4EW"]
 
 [[manuals]]
 kind = "support-page"
@@ -16,4 +19,9 @@ note = "page blocked automated fetch; URL from search results. Other models chan
 
 [[sources]]
 url = "https://www.frigidaire.com/Owner-Center/Product-Support--Manuals/?productCode=FFFW5000QW"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/bghd-e2wd.json"
+title = "ENERGY STAR Certified Clothes Washers, brand filter: Frigidaire"
 checked = 2026-11-28

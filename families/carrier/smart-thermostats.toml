@@ -5,9 +5,11 @@ name = "Carrier Infinity and smart thermostats"
 category = "thermostat"
 fuel = ["hardwired"]
 status = "current"
-model_patterns = ["SYSTXCC*", "TSTATCC*", "EB-STATE#ICR*"]
-model_examples = ["SYSTXCCWIC01-C", "SYSTXCCITC01-C", "TSTATCCEWF-01", "EB-STATE6ICR-01"]
 description = "Infinity System Control for Carrier communicating systems, plus Carrier-branded Wi-Fi and ecobee-built thermostats."
+model_patterns = ["SYSTXCCWIC01-C", "SYSTXCCITC01-C"]
+unconfirmed_patterns = ["SYSTXCCWIC##*", "SYSTXCCITC##*", "TSTATCC*"]
+pattern_sources = ["https://www.carrier.com/us/en/residential/smart-thermostats/systxccwic01-c/", "https://data.energystar.gov/resource/7p2p-wkbf.json"]
+model_examples = ["SYSTXCCWIC01-C", "SYSTXCCITC01-C", "TSTATCCEWF-01", "TSTATCCIEWF-01"]
 
 [[manuals]]
 kind = "product-page"
@@ -53,4 +55,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.carrier.com/residential/en/us/products/thermostats/"
 title = "Thermostat list"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/7p2p-wkbf.json"
+title = "ENERGY STAR smart thermostats dataset, brand filter Carrier"
 checked = 2026-11-28

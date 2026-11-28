@@ -6,7 +6,8 @@ category = "central-ac"
 extends = "central-ac"
 fuel = ["electric"]
 status = "current"
-model_examples = ["SL25KCV", "EL22KCV", "EL18KCV", "EL16KC1", "ML17KC2", "ML14KC1"]
+unconfirmed_patterns = ["EL1#KC*", "EL22KC*", "ML1#KC*", "ML1#XC*", "SL25KC*"]
+pattern_sources = ["https://www.lennox.com/products/heating-cooling/air-conditioners"]
 description = "Lennox split air conditioners in the Dave Lennox Signature, Elite and Merit series."
 
 [[manuals]]

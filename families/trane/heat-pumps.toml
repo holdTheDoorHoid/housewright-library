@@ -6,6 +6,9 @@ category = "heat-pump"
 extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
+unconfirmed_patterns = ["4TWV*", "5TWV*", "5TWR*", "5TWX*"]
+pattern_sources = ["https://data.energystar.gov/resource/3m3x-a2hy.json"]
+model_examples = ["4TWV0X36A1", "4TWV0X48A1", "5TWR5018A1", "5TWR5024A1", "5TWX5018A1"]
 description = "Trane split heat pumps in variable-speed, multi-speed and single-stage versions, plus packaged and ductless options."
 
 [[manuals]]
@@ -40,4 +43,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.trane.com/residential/en/resources/warranty-and-registration/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/3m3x-a2hy.json"
+title = "ENERGY STAR ducted heat pumps dataset, filtered to Trane"
 checked = 2026-11-28

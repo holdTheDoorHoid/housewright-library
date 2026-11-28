@@ -6,8 +6,9 @@ category = "heat-pump"
 extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
-model_patterns = ["MSZ*", "MFZ*"]
-model_examples = ["MSZ-FX", "MSZ-GX", "MSZ-EX", "MSZ-JX", "MSZ-WX", "MSZ-HX", "MFZ-KX"]
+model_patterns = ["MSZ@@*", "MFZ@@*"]
+pattern_sources = ["https://www.mitsubishicomfort.com/products/wall-mounted", "https://data.energystar.gov/resource/akti-mt5s.json"]
+model_examples = ["MSZ-FX09NL-U1", "MSZ-GX12NL-U1", "MSZ-EX12NLW-U1", "MSZ-HX12NL-U1"]
 description = "Mitsubishi Electric M-Series wall and floor mounted ductless indoor units, including Hyper-Heating Inverter systems."
 
 [[manuals]]
@@ -47,4 +48,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.mitsubishicomfort.com/warranty"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/akti-mt5s.json"
+title = "ENERGY STAR mini-split heat pumps dataset, filtered to Mitsubishi Electric"
 checked = 2026-11-28

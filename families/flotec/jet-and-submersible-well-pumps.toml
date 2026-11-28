@@ -7,6 +7,7 @@ extends = "well-pump"
 fuel = ["electric"]
 status = "current"
 model_patterns = ["FP2###*", "FP3###*", "FP4###*"]
+pattern_sources = ["https://www.pentair.com/en-us/flow/flotec/flotec-products.html"]
 model_examples = ["FP4032", "FP4112", "FP4205", "FP4432-01", "FP2222", "FP3342"]
 description = "Flotec shallow and deep well jet pumps and 4 inch submersibles, sold by Pentair."
 

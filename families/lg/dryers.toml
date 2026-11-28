@@ -6,6 +6,10 @@ category = "dryer"
 fuel = ["electric", "gas"]
 status = "current"
 description = "LG electric and gas front-load dryers, some with Flow Sense duct monitoring and a moisture sensor behind the lint filter."
+model_patterns = ["DLE####*", "DLG####*", "DLEX####*", "DLGX####*", "DLHC####*"]
+unconfirmed_patterns = ["DLGY####*", "DLHX####*"]
+pattern_sources = ["https://data.energystar.gov/resource/t9u7-4d2j.json", "https://www.lg.com/us/dryers"]
+model_examples = ["DLEX4000W", "DLG3421W", "DLHC5502W"]
 
 [[manuals]]
 kind = "manual-search"
@@ -62,4 +66,14 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.lg.com/us/support/help-library/lg-dryer-proper-venting-and-installation-tips--1384530313229"
 title = "LG dryer proper venting and installation tips"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/t9u7-4d2j.json"
+title = "ENERGY STAR Certified Clothes Dryers, brand filter: LG"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.lg.com/us/dryers"
+title = "LG dryers catalogue"
 checked = 2026-11-28

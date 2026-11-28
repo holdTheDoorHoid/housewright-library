@@ -5,7 +5,8 @@ name = "USI smoke and CO combination alarms"
 category = "co-alarm"
 fuel = ["battery", "hardwired"]
 status = "current"
-model_patterns = ["USI/SMCO/10YR/V", "USI/SMCO/HW10YR/P"]
+unconfirmed_patterns = ["USI/SMCO/10YR/V", "USI/SMCO/HW10YR/P"]
+pattern_sources = ["https://www.universalsecurity.com/products/10-year-battery-smoke-fire-and-carbon-monoxide-alarm-usi-smco-10yr-v", "https://www.universalsecurity.com/products/hardwire-smoke-fire-and-carbon-monoxide-alarm-with-10-year-battery-backup-usi-smco-hw10yr-p"]
 model_examples = ["USI/SMCO/10YR/V", "USI/SMCO/HW10YR/P"]
 description = "Combination alarms with 10-year battery, sold as battery-only (USI/SMCO/10YR/V) or hardwired with backup (USI/SMCO/HW10YR/P)."
 

@@ -7,7 +7,8 @@ extends = "heat-pump"
 fuel = ["electric"]
 status = "current"
 model_patterns = ["RP##@@*", "RD##@@*", "WP##@@*"]
-model_examples = ["RP19AY", "RD18AY", "RP18AZ", "RP16AZ", "RP14AY", "WP15AY"]
+pattern_sources = ["https://www.rheem.com/products/residential/heating-and-cooling/heat-pumps/"]
+model_examples = ["RP19AY60AJVCA", "RD18AY48AJVCA", "RP18AZ48AJVCA", "RP16AZ48AJ3CA", "RD17AZ36AJ3NA", "WP15AY48AD2NA"]
 description = "Rheem split heat pumps: Prestige, Classic Plus, Classic and Select series."
 
 [[manuals]]

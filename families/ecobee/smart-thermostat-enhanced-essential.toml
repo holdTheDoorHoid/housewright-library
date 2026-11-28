@@ -6,6 +6,9 @@ category = "thermostat"
 fuel = ["hardwired"]
 status = "current"
 description = "Lower-priced ecobee Wi-Fi thermostats."
+unconfirmed_patterns = ["EB-STATE6L-##", "EB-STATE7-##"]
+pattern_sources = ["https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-enhanced/", "https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-essential/"]
+model_examples = ["EB-STATE6L-01", "EB-STATE7-01"]
 
 [[manuals]]
 kind = "product-page"

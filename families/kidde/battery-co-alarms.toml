@@ -1,12 +1,14 @@
 format = 1
 id = "battery-co-alarms"
 brand = "kidde"
-name = "Kidde battery-powered CO alarms (COB series)"
+name = "Kidde battery-powered CO alarms (COB and COPP series)"
 category = "co-alarm"
 fuel = ["battery"]
 status = "current"
-model_patterns = ["COB*"]
-model_examples = ["COB", "COBD", "COBDL", "COB10", "COBD10", "COBDL10"]
+model_patterns = ["KNCOPPB*"]
+unconfirmed_patterns = ["KNCOBB*", "C3010*"]
+pattern_sources = ["https://www.kidde.com/home-safety/en/us/products/fire-safety/co-alarms/kn-cob-b-lpm/", "https://www.kidde.com/products/carbon-monoxide-alarms/battery-with-digital-display-carbon-monoxide-alarm", "https://www.kidde.com/products/carbon-monoxide-alarms/carbon-monoxide-alarm-with-digital-display", "https://www.kidde.com/products/carbon-monoxide-alarms/10-year-battery-power-carbon-monoxide-alarm"]
+model_examples = ["KN-COB-B-LPM", "KN-COB-B-LP", "KN-COPP-B-LPM", "KN-COPP-B-LP", "KN-COPP-B", "C3010"]
 description = "Plug-free carbon monoxide alarms on AA batteries, plus 10-year sealed-battery versions; D means digital display and L means low-level alert."
 
 [[manuals]]
@@ -78,4 +80,24 @@ checked = 2026-11-28
 [[sources]]
 url = "https://brand.kidde.com/m/10712bc721ccef25/original/UG_CO-DC_En.pdf"
 title = "User guide (PDF, not fetched)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/home-safety/en/us/products/fire-safety/co-alarms/kn-cob-b-lpm/"
+title = "Kidde KN-COB-B-LPM product page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/products/carbon-monoxide-alarms/battery-with-digital-display-carbon-monoxide-alarm"
+title = "Kidde KN-COPP-B product page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/products/carbon-monoxide-alarms/carbon-monoxide-alarm-with-digital-display"
+title = "Kidde KN-COPP-B-LP product page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.kidde.com/products/carbon-monoxide-alarms/10-year-battery-power-carbon-monoxide-alarm"
+title = "Kidde C3010 product page"
 checked = 2026-11-28

@@ -6,8 +6,11 @@ category = "boiler"
 extends = "boiler"
 fuel = ["gas", "propane"]
 status = "current"
-model_examples = ["PF-80", "PF-140", "PF-210", "PF-300"]
 description = "Stainless steel sealed-combustion direct-vent gas boilers, 50 to 300 MBH input."
+model_patterns = ["PF-##", "PF-###"]
+unconfirmed_patterns = ["PF-###-LP", "PF-###-NAT"]
+pattern_sources = ["https://www.peerlessboilers.com/products/peerless-purefire/", "https://data.energystar.gov/resource/6rww-hpns.json"]
+model_examples = ["PF-80", "PF-140", "PF-210", "PF-300", "PF-200-LP"]
 
 [[manuals]]
 kind = "product-page"
@@ -54,4 +57,9 @@ checked = 2026-11-28
 [[sources]]
 url = "https://www.peerlessboilers.com/wp-content/uploads/2017/10/PF8248-R9_PF50-399_IOM_web0426.pdf"
 title = "PDF link, HEAD check only (200, application/pdf)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/6rww-hpns.json"
+title = "ENERGY STAR boilers dataset, brand filter Peerless"
 checked = 2026-11-28

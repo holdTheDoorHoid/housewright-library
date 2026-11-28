@@ -6,6 +6,8 @@ category = "water-heater-heat-pump"
 extends = "heat-pump-water-heater"
 fuel = ["electric"]
 status = "current"
+unconfirmed_patterns = ["PF##S10FPY*"]
+pattern_sources = ["https://www.geappliances.com/appliance/GE-Profile-GEOSPRING-Smart-Hybrid-Heat-Pump-Water-Heater-65-gallon-120V-FlexCapacity-PF65S10FPY", "https://data.energystar.gov/resource/v7jr-74b4.json"]
 model_examples = ["PF65S10FPY"]
 description = "The current GE Profile GeoSpring 65-gallon 120V FlexCapacity hybrid; older GeoSpring models are not covered by the cited pages."
 
@@ -36,4 +38,9 @@ checked = 2026-11-28
 
 [[sources]]
 url = "https://www.geappliances.com/ge/service-and-support/"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/v7jr-74b4.json"
+title = "ENERGY STAR heat pump water heaters, brand filter GE Profile"
 checked = 2026-11-28

@@ -5,9 +5,11 @@ name = "Sensi Lite, Smart, Touch and Touch 2 thermostats"
 category = "thermostat"
 fuel = ["hardwired"]
 status = "current"
-model_patterns = ["1F96U-42WF*", "ST76*"]
-model_examples = ["1F96U-42WF"]
 description = "Wi-Fi thermostats from Sensi by Copeland, each with its own install guide."
+model_patterns = ["1F76U-42WFB*", "ST25*", "1F87U-42WF*", "ST55*", "1F95U-42WF*", "ST75*", "1F96U-42WF*", "ST76*"]
+unconfirmed_patterns = ["1F76U-22WFB*"]
+pattern_sources = ["https://sensi.copeland.com/en-us/support/installation/installing-sensi-lite-smart-thermostat", "https://sensi.copeland.com/en-us/support/installation/installing-sensi-smart-thermostat", "https://sensi.copeland.com/en-us/support/installation/installing-sensi-touch-smart-thermostat", "https://sensi.copeland.com/en-us/support/installation/installing-sensi-touch2-smart-thermostat", "https://data.energystar.gov/resource/7p2p-wkbf.json"]
+model_examples = ["1F96U-42WF", "1F95U-42WF", "1F87U-42WF", "ST25", "ST55", "ST76"]
 
 [[manuals]]
 kind = "manual-search"
@@ -73,4 +75,24 @@ checked = 2026-11-28
 [[sources]]
 url = "https://media.copeland.com/8778ef3f-a339-4e44-b954-b16b010c870b/R-5664%20-%20Sensi%20Lite%20-%20Install%20Guide.pdf"
 title = "PDF link, HEAD check only (200, application/pdf)"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://sensi.copeland.com/en-us/support/installation/installing-sensi-lite-smart-thermostat"
+title = "Installing the Sensi Lite smart thermostat"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://sensi.copeland.com/en-us/support/installation/installing-sensi-smart-thermostat"
+title = "Installing the Sensi smart thermostat"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://sensi.copeland.com/en-us/support/installation/installing-sensi-touch-smart-thermostat"
+title = "Installing the Sensi Touch smart thermostat"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://data.energystar.gov/resource/7p2p-wkbf.json"
+title = "ENERGY STAR smart thermostats dataset, brand filter Sensi"
 checked = 2026-11-28

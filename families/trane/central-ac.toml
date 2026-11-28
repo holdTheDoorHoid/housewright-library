@@ -6,6 +6,9 @@ category = "central-ac"
 extends = "central-ac"
 fuel = ["electric"]
 status = "current"
+model_patterns = ["5TT@#*"]
+pattern_sources = ["https://www.trane.com/residential/en/products/air-conditioners/"]
+model_examples = ["5TTR3018A1000A", "5TTA3036A3000A", "5TTV0X24A1000A", "5TTX6018A1000A"]
 description = "Trane split air conditioners, including the XV20i TruComfort variable-speed model and XR13 to XR17 lines."
 
 [[manuals]]

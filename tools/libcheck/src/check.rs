@@ -495,6 +495,10 @@ fn validate(root: &Path, lib: &Library, rep: &mut Report) {
         let mut seen_src = BTreeSet::new();
         for s in &f.sources {
             check_url(rep, &p, "source", &s.url, Some(&allowed));
+            let said = format!("{} {}", s.title.as_deref().unwrap_or(""), s.note.as_deref().unwrap_or("")).to_ascii_lowercase();
+            if !s.unverified && !s.url.to_ascii_lowercase().contains(".pdf") && ["not opened", "not fetched", "not checked", "not read", "search result"].iter().any(|k| said.contains(k)) {
+                rep.warn(&p, format!("source '{}' says it was not opened; open it, or set unverified = true", s.url));
+            }
             if !seen_src.insert(s.url.as_str()) {
                 rep.err(&p, format!("source '{}' listed twice", s.url));
             }
@@ -570,6 +574,14 @@ fn validate(root: &Path, lib: &Library, rep: &mut Report) {
             }
             if let Some(s) = &t.schedule {
                 check_schedule(rep, &p, &what, s);
+                if is_override {
+                    let kind = s.get("kind").and_then(|v| v.as_str()).unwrap_or("");
+                    let val = s.get("every").or_else(|| s.get("season")).or_else(|| s.get("or_every")).and_then(|v| v.as_str()).unwrap_or("");
+                    let summary = format!("{kind} {val}");
+                    if parent.and_then(|tr| tr.schedules.get(&t.key)) == Some(&summary) {
+                        rep.warn(&p, format!("{what}: schedule repeats the generic template ({summary}); drop it or put the guidance in a fact"));
+                    }
+                }
             }
             if let Some(m) = t.minutes {
                 if !(1..=600).contains(&m) {

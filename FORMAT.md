@@ -46,7 +46,7 @@ root. A file that fails the check cannot be merged.
 - Text fields are one line, plain text, no Markdown, no URLs (URLs go in
   `url` / `source`).
 - `unverified = true` and `note = "..."` may be added to any fact, consumable,
-  task, manual, source or warranty block, and to the family itself (use that for doubtful model patterns). Unverified entries are
+  task, manual, recall, source or warranty block, and to the family itself (use that for doubtful model patterns). Unverified entries are
   kept so someone can confirm them later, and are counted in `COVERAGE.md`;
   the app should show them with a "not confirmed" marker or skip them.
 

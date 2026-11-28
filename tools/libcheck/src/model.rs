@@ -28,6 +28,9 @@ pub struct TemplateRef {
     #[serde(default)]
     #[allow(dead_code)]
     pub fields: Vec<String>,
+    /// Task key -> "kind every-or-season", e.g. "fixed 1 year".
+    #[serde(default)]
+    pub schedules: std::collections::BTreeMap<String, String>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -196,6 +199,8 @@ pub struct Recall {
     pub title: String,
     pub date: Option<Datetime>,
     pub url: String,
+    #[serde(default)]
+    pub unverified: bool,
     pub note: Option<String>,
 }
 
@@ -209,6 +214,7 @@ impl Family {
             + self.tasks.iter().filter(|t| t.unverified).count()
             + self.warranty.as_ref().map_or(0, |w| usize::from(w.unverified))
             + self.sources.iter().filter(|s| s.unverified).count()
+            + self.recalls.iter().filter(|r| r.unverified).count()
     }
 
     /// Every URL this family points at, with what kind of reference it is.

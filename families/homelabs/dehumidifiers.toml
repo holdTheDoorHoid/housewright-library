@@ -1,0 +1,53 @@
+format = 1
+id = "dehumidifiers"
+brand = "homelabs"
+name = "hOmeLabs dehumidifiers (22 to 50 pint, Wi-Fi and pump models)"
+category = "dehumidifier"
+status = "current"
+description = "hOmeLabs portable dehumidifiers; manuals are listed by product SKU."
+
+[[manuals]]
+kind = "manual-search"
+title = "Manuals page, download by SKU"
+url = "https://www.homelabs.com/pages/manuals"
+source = "https://www.homelabs.com/pages/manuals"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[manuals]]
+kind = "support-page"
+title = "Support"
+url = "https://www.homelabs.com/pages/support"
+source = "https://www.homelabs.com/pages/support"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[manuals]]
+kind = "support-page"
+title = "Warranty"
+url = "https://www.homelabs.com/pages/warranty"
+source = "https://www.homelabs.com/pages/warranty"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[facts]]
+topic = "manual"
+text = "The manuals page asks for the product SKU, which is on the unit or its packaging, and offers a download for each dehumidifier SKU."
+source = "https://www.homelabs.com/pages/manuals"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[sources]]
+url = "https://www.homelabs.com/pages/manuals"
+title = "hOmeLabs manuals"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.homelabs.com/pages/support"
+title = "hOmeLabs support"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.homelabs.com/pages/warranty"
+title = "hOmeLabs warranty"
+checked = 2026-11-28

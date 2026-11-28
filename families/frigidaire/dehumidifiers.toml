@@ -1,0 +1,52 @@
+format = 1
+id = "dehumidifiers"
+brand = "frigidaire"
+name = "Frigidaire dehumidifiers (25 to 70 pint)"
+category = "dehumidifier"
+status = "current"
+description = "Frigidaire portable dehumidifiers, some with built-in pump."
+
+[[manuals]]
+kind = "support-page"
+title = "Product support page, 50 pint dehumidifier FFAD5033W1"
+url = "https://www.frigidaire.com/Owner-Center/Product-Support/FFAD5033W1"
+source = "https://www.frigidaire.com/Owner-Center/Product-Support/FFAD5033W1"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[manuals]]
+kind = "support-page"
+title = "How to clean and care for your dehumidifier"
+url = "https://owner.frigidaire.com/support-articles/article/1853091-how-to-clean-and-care-for-your-dehumidifier"
+source = "https://owner.frigidaire.com/support-articles/article/1853091-how-to-clean-and-care-for-your-dehumidifier"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[facts]]
+topic = "filter"
+text = "Clean the washable filter and flush the drain hose before putting the unit back into use after storage. The care article covers the cabinet and the bucket separately."
+source = "https://owner.frigidaire.com/support-articles/article/1853091-how-to-clean-and-care-for-your-dehumidifier"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[facts]]
+topic = "troubleshooting"
+text = "A compressor overload code (H3 or E5) calls for checking that the unit has proper clearance around it and that the filter is clean."
+source = "https://owner.frigidaire.com/support-articles/article/1838728-dehumidifiers-error-code-guide"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[sources]]
+url = "https://www.frigidaire.com/Owner-Center/Product-Support/FFAD5033W1"
+title = "FFAD5033W1 product support"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://owner.frigidaire.com/support-articles/article/1853091-how-to-clean-and-care-for-your-dehumidifier"
+title = "Dehumidifier care article"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://owner.frigidaire.com/support-articles/article/1838728-dehumidifiers-error-code-guide"
+title = "Dehumidifier error code guide"
+checked = 2026-11-28

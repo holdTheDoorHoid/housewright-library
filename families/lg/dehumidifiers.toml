@@ -1,0 +1,40 @@
+format = 1
+id = "dehumidifiers"
+brand = "lg"
+name = "LG PuriCare dehumidifiers"
+category = "dehumidifier"
+status = "current"
+description = "LG PuriCare portable dehumidifiers, for example the 50 pint UD501KOG5."
+
+[[manuals]]
+kind = "product-page"
+title = "50 pint PuriCare dehumidifier UD501KOG5"
+url = "https://www.lg.com/us/dehumidifiers/lg-ud501kog5-50-pint-dehumidifier"
+source = "https://www.lg.com/us/dehumidifiers/lg-ud501kog5-50-pint-dehumidifier"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[manuals]]
+kind = "support-page"
+title = "Dehumidifier general usage help article"
+url = "https://www.lg.com/us/support/help-library/lg-dehumidifier-general-usage--20150768174494"
+source = "https://www.lg.com/us/support/help-library/lg-dehumidifier-general-usage--20150768174494"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[facts]]
+topic = "filter"
+text = "The filter light comes on after about 350 hours of running. Clean the filter if it needs it, then hold the Filter Reset button for 3 seconds to clear the counter."
+source = "https://www.lg.com/us/support/help-library/lg-dehumidifier-general-usage--20150768174494"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[sources]]
+url = "https://www.lg.com/us/dehumidifiers/lg-ud501kog5-50-pint-dehumidifier"
+title = "UD501KOG5 product page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.lg.com/us/support/help-library/lg-dehumidifier-general-usage--20150768174494"
+title = "LG dehumidifier general usage"
+checked = 2026-11-28

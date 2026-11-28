@@ -1,0 +1,55 @@
+format = 1
+id = "window-air-conditioners"
+brand = "midea"
+name = "Midea U-shaped and standard window air conditioners"
+category = "window-ac"
+status = "current"
+description = "Midea window units including the U-shaped inverter models."
+model_examples = ["MAW08V1DWT", "MAW10V1DWT", "MAW12V1DWT", "MAW10S1DWBL"]
+
+[[manuals]]
+kind = "manual-pdf"
+title = "U-shaped window air conditioner manual (MAW08, MAW10, MAW12 V1DWT)"
+url = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/u-shape-all-models/Midea%20U%20AC%20User%20Manual.pdf"
+source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/u-shape-all-models/Midea%20U%20AC%20User%20Manual.pdf"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[manuals]]
+kind = "manual-pdf"
+title = "User guide MAW10S1DWBL"
+url = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/maw10s1dwbl/MAW10S1DWBL-User-Guide.pdf"
+source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/maw10s1dwbl/MAW10S1DWBL-User-Guide.pdf"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[facts]]
+topic = "filter"
+text = "On the U-shaped models check the filter at least every two weeks. Lift it out by the center, vacuum or wash it in water below about 104 F, shake off and let it dry completely before refitting."
+source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/u-shape-all-models/Midea%20U%20AC%20User%20Manual.pdf"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[facts]]
+topic = "filter"
+text = "Some models have a filter reminder LED that lights after about 250 hours of running and is reset with a button press after cleaning. Other Midea window units list monthly checks, so read your model manual."
+source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/u-shape-all-models/Midea%20U%20AC%20User%20Manual.pdf"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[tasks]]
+key = "filter"
+schedule = { kind = "fixed", every = "2 weeks" }
+note = "The U-shaped model manuals ask for a filter check about every two weeks.; figure from a search-result excerpt, page not opened."
+source = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/u-shape-all-models/Midea%20U%20AC%20User%20Manual.pdf"
+unverified = true
+
+[[sources]]
+url = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/u-shape-all-models/Midea%20U%20AC%20User%20Manual.pdf"
+title = "Midea U-shaped manual"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://www.midea.com/content/dam/midea-aem/us/air-conditioners/window-air-conditioners/maw10s1dwbl/MAW10S1DWBL-User-Guide.pdf"
+title = "MAW10S1DWBL user guide"
+checked = 2026-11-28

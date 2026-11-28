@@ -1,0 +1,41 @@
+format = 1
+id = "window-air-conditioners"
+brand = "ge-appliances"
+name = "GE window and room air conditioners"
+category = "window-ac"
+status = "current"
+description = "GE window-mounted room air conditioners."
+
+[[manuals]]
+kind = "support-page"
+title = "Get your room air conditioner ready for summer"
+url = "https://www.geappliances.com/ge/lifestyles/preparing-air-conditioner-for-summer"
+source = "https://www.geappliances.com/ge/lifestyles/preparing-air-conditioner-for-summer"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[facts]]
+topic = "filter"
+text = "Check the filter before each season and at least every 30 days while the unit is running; clean it more often if it clogs. Wash in warm soapy water, rinse well and dry fully before refitting."
+source = "https://www.geappliances.com/ge/lifestyles/preparing-air-conditioner-for-summer"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[facts]]
+topic = "filter"
+text = "Never run the unit without its filter, because dirt and lint clog the coil and cut performance."
+source = "https://www.geappliances.com/ge/lifestyles/preparing-air-conditioner-for-summer"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[tasks]]
+key = "filter"
+schedule = { kind = "fixed", every = "1 month" }
+note = "GE window AC guidance is to check the filter at least every 30 days in use.; figure from a search-result excerpt, page not opened."
+source = "https://www.geappliances.com/ge/lifestyles/preparing-air-conditioner-for-summer"
+unverified = true
+
+[[sources]]
+url = "https://www.geappliances.com/ge/lifestyles/preparing-air-conditioner-for-summer"
+title = "GE room air conditioner seasonal prep"
+checked = 2026-11-28

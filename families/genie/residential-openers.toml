@@ -1,0 +1,61 @@
+format = 1
+id = "residential-openers"
+brand = "genie"
+name = "Genie residential garage door openers"
+category = "garage-door-opener"
+status = "current"
+description = "Genie home openers with Safe-T-Beam photo-eye sensors, some with battery backup and Aladdin Connect."
+
+[[manuals]]
+kind = "manual-search"
+title = "Operation and maintenance manuals (owner manuals list)"
+url = "https://support.geniecompany.com/app/answers/detail/a_id/1308"
+source = "https://www.geniecompany.com/"
+
+[[manuals]]
+kind = "support-page"
+title = "Maintenance and safety tips"
+url = "https://support.geniecompany.com/app/answers/detail/a_id/1221/~/maintenance-and-safety-tips"
+source = "https://support.geniecompany.com/app/answers/detail/a_id/1221/~/maintenance-and-safety-tips"
+unverified = true
+note = "page not fetched; URL and details taken from search results"
+
+[[manuals]]
+kind = "support-page"
+title = "Customer support"
+url = "https://support.geniecompany.com/"
+source = "https://www.geniecompany.com/"
+
+[[facts]]
+topic = "safety"
+text = "Monthly, lay a 2x4 flat in the middle of the opening and close the door; it should start reversing within about two seconds. If not, lower the close force setting, and contact a Genie dealer if it still fails."
+source = "https://support.geniecompany.com/app/answers/detail/a_id/1221/~/maintenance-and-safety-tips"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[facts]]
+topic = "safety"
+text = "Monthly, also start the door closing and roll a ball through the Safe-T-Beam path; the door should stop and reverse. Check the sensor wiring for loose or damaged connections, and test battery backup by unplugging the opener."
+source = "https://support.geniecompany.com/app/answers/detail/a_id/1221/~/maintenance-and-safety-tips"
+unverified = true
+note = "figure read from a search-result excerpt; the page or PDF was not opened"
+
+[[sources]]
+url = "https://www.geniecompany.com/"
+title = "Genie home page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://support.geniecompany.com/"
+title = "Genie customer support, linked from home page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://support.geniecompany.com/app/answers/detail/a_id/1308"
+title = "Genie owner manuals list, linked from home page"
+checked = 2026-11-28
+
+[[sources]]
+url = "https://support.geniecompany.com/app/answers/detail/a_id/1221/~/maintenance-and-safety-tips"
+title = "Genie maintenance and safety tips"
+checked = 2026-11-28

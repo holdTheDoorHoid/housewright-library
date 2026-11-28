@@ -2,6 +2,7 @@ format = 1
 id = "bosch"
 name = "Bosch"
 aliases = ["BOSCH", "BSH Home Appliances", "Bosch Home Appliances"]
+same_label_as = ["bosch-thermotechnology"]
 parent = "BSH Hausgeraete"
 domains = ["bosch-home.com", "bosch-homecomfort.com"]
 website = "https://www.bosch-home.com/us/"

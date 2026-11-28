@@ -1,7 +1,8 @@
 format = 1
 id = "kohler-energy"
 name = "Kohler Energy"
-aliases = ["KOHLER", "Kohler Power Systems", "Kohler Co", "Rehlko"]
+aliases = ["KOHLER", "Kohler Power Systems", "Kohler Energy", "Rehlko"]
+same_label_as = ["kohler"]
 parent = "Rehlko"
 domains = ["kohlerpower.com", "kohlerenergy.com", "rehlko.com", "kohler.com"]
 website = "https://www.rehlko.com/"

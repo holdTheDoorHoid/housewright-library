@@ -2,6 +2,7 @@ format = 1
 id = "american-standard-hvac"
 name = "American Standard Heating and Air Conditioning"
 aliases = ["AMERICAN STANDARD", "American Standard Heating & Air Conditioning", "American Standard HVAC"]
+same_label_as = ["american-standard"]
 parent = "Trane Technologies"
 domains = ["americanstandardair.com"]
 website = "https://www.americanstandardair.com/"

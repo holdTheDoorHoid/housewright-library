@@ -2,6 +2,7 @@ format = 1
 id = "kohler"
 name = "Kohler"
 aliases = ["KOHLER", "Kohler Co.", "Kohler Co"]
+same_label_as = ["kohler-energy"]
 domains = ["kohler.com"]
 website = "https://www.kohler.com/"
 support_url = "https://www.kohler.com/en/support"

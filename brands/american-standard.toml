@@ -2,6 +2,7 @@ format = 1
 id = "american-standard"
 name = "American Standard"
 aliases = ["AMERICAN STANDARD", "American Standard Brands"]
+same_label_as = ["american-standard-hvac"]
 parent = "LIXIL"
 domains = ["americanstandard-us.com"]
 website = "https://www.americanstandard-us.com/"
